@@ -1,0 +1,56 @@
+{
+  "pure_ml": {
+    "start": "2022-01-01",
+    "end": "2026-05-20",
+    "years": 4.37,
+    "n_weeks": 222,
+    "total_invested": 2220000.0,
+    "final_value": 2256109.88,
+    "total_return": 0.0024,
+    "annual_return": 0.0005,
+    "weekly_win_rate": 0.5315,
+    "max_drawdown": -0.0447,
+    "sharpe": 0.0356,
+    "calmar": 0.0121,
+    "sortino": 0.0336,
+    "constraints": {
+      "win_rate_ok": true,
+      "max_dd_ok": true
+    },
+    "defense_stats": {
+      "n_defense_weeks": 64,
+      "n_cash_weeks": 0
+    }
+  },
+  "core_satellite": {
+    "start": "2022-01-01",
+    "end": "2026-05-20",
+    "years": 4.37,
+    "n_weeks": 222,
+    "total_invested": 2220000.0,
+    "final_value": 2554940.43,
+    "total_return": -0.423,
+    "annual_return": -0.1183,
+    "weekly_win_rate": 0.5676,
+    "max_drawdown": -0.6285,
+    "sharpe": -0.4485,
+    "calmar": -0.1883,
+    "sortino": -0.3842,
+    "constraints": {
+      "win_rate_ok": true,
+      "max_dd_ok": false
+    },
+    "defense_stats": {
+      "n_defense_weeks": 220,
+      "n_cash_weeks": 220
+    },
+    "core_etf": "513300",
+    "core_amount_per_week": 2000,
+    "core_invested": 444000.0,
+    "core_final_value": 757606.0,
+    "core_return": 0.7063,
+    "satellite_invested": 1776000.0,
+    "satellite_final_value": 29553.64,
+    "satellite_return": -0.9834
+  }
+}

@@ -1,0 +1,1451 @@
+{
+  "funds": {
+    "008253": {
+      "name": "华宝致远A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 26.88,
+          "sharpe": 0.39,
+          "max_drawdown": -51.56,
+          "tier2_count": 1,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 26.88,
+          "sharpe": 0.39,
+          "max_drawdown": -51.56,
+          "tier2_count": 1,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "001668": {
+      "name": "汇添富全球移动互联A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 25.38,
+          "sharpe": 0.59,
+          "max_drawdown": -42.04,
+          "tier2_count": 1,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 25.38,
+          "sharpe": 0.59,
+          "max_drawdown": -42.04,
+          "tier2_count": 1,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "005698": {
+      "name": "华夏全球科技先锋A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 37.26,
+          "sharpe": 0.74,
+          "max_drawdown": -54.28,
+          "tier2_count": 1,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 37.26,
+          "sharpe": 0.74,
+          "max_drawdown": -54.28,
+          "tier2_count": 1,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "013402": {
+      "name": "华夏恒生科技A",
+      "category": "contra",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "成立仅 4.6 年 (要求 ≥ 5)",
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 3.09,
+          "sharpe": -0.03,
+          "max_drawdown": -52.44,
+          "tier2_count": 0,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "成立仅 4.6 年 (要求 ≥ 5)",
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 3.09,
+          "sharpe": -0.03,
+          "max_drawdown": -52.44,
+          "tier2_count": 0,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "501226": {
+      "name": "长城全球新能源车A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": true,
+          "failures": [
+            "成立仅 3.1 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 51.91,
+          "sharpe": 1.52,
+          "max_drawdown": -23.85,
+          "tier2_count": 5,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": true,
+          "failures": [
+            "成立仅 3.1 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 51.91,
+          "sharpe": 1.52,
+          "max_drawdown": -23.85,
+          "tier2_count": 5,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "164212": {
+      "name": "天弘全球新能源汽车A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "成立仅 2.9 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 48.97,
+          "sharpe": 1.18,
+          "max_drawdown": -23.32,
+          "tier2_count": 5,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "成立仅 2.9 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 48.97,
+          "sharpe": 1.18,
+          "max_drawdown": -23.32,
+          "tier2_count": 5,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "012535": {
+      "name": "万家全球成长A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "成立仅 4.6 年 (要求 ≥ 5)",
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 18.3,
+          "sharpe": -0.03,
+          "max_drawdown": -61.38,
+          "tier2_count": 0,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "成立仅 4.6 年 (要求 ≥ 5)",
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 18.3,
+          "sharpe": -0.03,
+          "max_drawdown": -61.38,
+          "tier2_count": 0,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "018155": {
+      "name": "创金合信全球医药A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "成立仅 2.5 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 32.59,
+          "sharpe": 0.88,
+          "max_drawdown": -20.73,
+          "tier2_count": 3,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "成立仅 2.5 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 32.59,
+          "sharpe": 0.88,
+          "max_drawdown": -20.73,
+          "tier2_count": 3,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "018229": {
+      "name": "易方达全球优质企业A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "成立仅 2.5 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 59.76,
+          "sharpe": 1.77,
+          "max_drawdown": -20.02,
+          "tier2_count": 5,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "成立仅 2.5 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 59.76,
+          "sharpe": 1.77,
+          "max_drawdown": -20.02,
+          "tier2_count": 5,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "013328": {
+      "name": "嘉实全球价值A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": true,
+          "failures": [
+            "成立仅 4.5 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 21.79,
+          "sharpe": 0.73,
+          "max_drawdown": -17.48,
+          "tier2_count": 4,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": true,
+          "failures": [
+            "成立仅 4.5 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 21.79,
+          "sharpe": 0.73,
+          "max_drawdown": -17.48,
+          "tier2_count": 4,
+          "bonus_score": 0
+        }
+      ],
+      "rising_star_score": 0.91,
+      "rising_star_date": "2026-05-17"
+    },
+    "457001": {
+      "name": "国富亚洲机会A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 33.86,
+          "sharpe": 0.49,
+          "max_drawdown": -48.52,
+          "tier2_count": 1,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 33.86,
+          "sharpe": 0.49,
+          "max_drawdown": -48.52,
+          "tier2_count": 1,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "008072": {
+      "name": "",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 25.06,
+          "sharpe": 0.52,
+          "max_drawdown": -49.0,
+          "tier2_count": 1,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 25.06,
+          "sharpe": 0.52,
+          "max_drawdown": -49.0,
+          "tier2_count": 1,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "000218": {
+      "name": "",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": true,
+          "failures": [],
+          "xirr_5yr": 27.67,
+          "sharpe": 1.06,
+          "max_drawdown": -25.02,
+          "tier2_count": 4,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": true,
+          "failures": [],
+          "xirr_5yr": 27.67,
+          "sharpe": 1.06,
+          "max_drawdown": -25.02,
+          "tier2_count": 4,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "014678": {
+      "name": "",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "成立仅 3.8 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 4.28,
+          "sharpe": 0.56,
+          "max_drawdown": -1.58,
+          "tier2_count": 3,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "成立仅 3.8 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 4.28,
+          "sharpe": 0.56,
+          "max_drawdown": -1.58,
+          "tier2_count": 3,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "519696": {
+      "name": "交银环球精选A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 7.86,
+          "sharpe": 0.1,
+          "max_drawdown": -32.2,
+          "tier2_count": 0,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 7.86,
+          "sharpe": 0.1,
+          "max_drawdown": -32.2,
+          "tier2_count": 0,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "002891": {
+      "name": "华夏移动互联",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 22.69,
+          "sharpe": 0.12,
+          "max_drawdown": -66.11,
+          "tier2_count": 1,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 22.69,
+          "sharpe": 0.12,
+          "max_drawdown": -66.11,
+          "tier2_count": 1,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "100055": {
+      "name": "富国全球科技互联网A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 33.24,
+          "sharpe": 0.7,
+          "max_drawdown": -46.94,
+          "tier2_count": 1,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 33.24,
+          "sharpe": 0.7,
+          "max_drawdown": -46.94,
+          "tier2_count": 1,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "017436": {
+      "name": "华宝纳斯达克精选A",
+      "category": "nasdaq_core",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": true,
+          "failures": [
+            "成立仅 3.2 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 27.27,
+          "sharpe": 1.18,
+          "max_drawdown": -29.87,
+          "tier2_count": 5,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": true,
+          "failures": [
+            "成立仅 3.2 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 27.27,
+          "sharpe": 1.18,
+          "max_drawdown": -29.87,
+          "tier2_count": 5,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "017653": {
+      "name": "创金合信全球芯片A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": true,
+          "failures": [
+            "成立仅 3.1 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 41.03,
+          "sharpe": 1.13,
+          "max_drawdown": -23.85,
+          "tier2_count": 5,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": true,
+          "failures": [
+            "成立仅 3.1 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 41.03,
+          "sharpe": 1.13,
+          "max_drawdown": -23.85,
+          "tier2_count": 5,
+          "bonus_score": 0
+        }
+      ],
+      "rising_star_score": 0.92,
+      "rising_star_date": "2026-05-17"
+    },
+    "040046": {
+      "name": "华安纳斯达克100A",
+      "category": "nasdaq_core",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 21.35,
+          "sharpe": 0.69,
+          "max_drawdown": -31.24,
+          "tier2_count": 2,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 21.35,
+          "sharpe": 0.69,
+          "max_drawdown": -31.24,
+          "tier2_count": 2,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "012920": {
+      "name": "易方达全球成长精选A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": true,
+          "failures": [
+            "成立仅 4.3 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 65.02,
+          "sharpe": 1.62,
+          "max_drawdown": -20.18,
+          "tier2_count": 5,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": true,
+          "failures": [
+            "成立仅 4.3 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 65.02,
+          "sharpe": 1.62,
+          "max_drawdown": -20.18,
+          "tier2_count": 5,
+          "bonus_score": 0
+        }
+      ],
+      "rising_star_score": 0.83,
+      "rising_star_date": "2026-05-17"
+    },
+    "000041": {
+      "name": "华夏全球股票",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 15.49,
+          "sharpe": 0.27,
+          "max_drawdown": -59.31,
+          "tier2_count": 0,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 15.49,
+          "sharpe": 0.27,
+          "max_drawdown": -59.31,
+          "tier2_count": 0,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "486002": {
+      "name": "工银全球精选A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 13.83,
+          "sharpe": 0.53,
+          "max_drawdown": -28.69,
+          "tier2_count": 2,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 13.83,
+          "sharpe": 0.53,
+          "max_drawdown": -28.69,
+          "tier2_count": 2,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "017730": {
+      "name": "嘉实全球产业升级A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": true,
+          "failures": [
+            "成立仅 3.3 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 69.95,
+          "sharpe": 1.7,
+          "max_drawdown": -27.98,
+          "tier2_count": 5,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": true,
+          "failures": [
+            "成立仅 3.3 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 69.95,
+          "sharpe": 1.7,
+          "max_drawdown": -27.98,
+          "tier2_count": 5,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "007721": {
+      "name": "天弘标普500A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 14.95,
+          "sharpe": 0.69,
+          "max_drawdown": -31.07,
+          "tier2_count": 1,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 14.95,
+          "sharpe": 0.69,
+          "max_drawdown": -31.07,
+          "tier2_count": 1,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "012348": {
+      "name": "天弘恒生科技A",
+      "category": "contra",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "成立仅 4.9 年 (要求 ≥ 5)",
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 2.43,
+          "sharpe": -0.13,
+          "max_drawdown": -57.84,
+          "tier2_count": 0,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "成立仅 4.9 年 (要求 ≥ 5)",
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 2.43,
+          "sharpe": -0.13,
+          "max_drawdown": -57.84,
+          "tier2_count": 0,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "012733": {
+      "name": "",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "成立仅 4.2 年 (要求 ≥ 5)",
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%"
+          ],
+          "xirr_5yr": 39.54,
+          "sharpe": 0.69,
+          "max_drawdown": -42.75,
+          "tier2_count": 2,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "成立仅 4.2 年 (要求 ≥ 5)",
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%"
+          ],
+          "xirr_5yr": 39.54,
+          "sharpe": 0.69,
+          "max_drawdown": -42.75,
+          "tier2_count": 2,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "016664": {
+      "name": "天弘全球高端制造A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": true,
+          "failures": [
+            "成立仅 3.0 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 79.04,
+          "sharpe": 1.56,
+          "max_drawdown": -30.39,
+          "tier2_count": 4,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": true,
+          "failures": [
+            "成立仅 3.0 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 79.04,
+          "sharpe": 1.56,
+          "max_drawdown": -30.39,
+          "tier2_count": 4,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "007455": {
+      "name": "富国蓝筹精选A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 19.78,
+          "sharpe": 0.32,
+          "max_drawdown": -45.88,
+          "tier2_count": 0,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 19.78,
+          "sharpe": 0.32,
+          "max_drawdown": -45.88,
+          "tier2_count": 0,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "003949": {
+      "name": "",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 2.72,
+          "sharpe": -0.01,
+          "max_drawdown": -4.05,
+          "tier2_count": 2,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 2.72,
+          "sharpe": -0.01,
+          "max_drawdown": -4.05,
+          "tier2_count": 2,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "006373": {
+      "name": "国富全球科技互联A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": true,
+          "failures": [],
+          "xirr_5yr": 42.58,
+          "sharpe": 1.09,
+          "max_drawdown": -34.53,
+          "tier2_count": 4,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": true,
+          "failures": [],
+          "xirr_5yr": 42.58,
+          "sharpe": 1.09,
+          "max_drawdown": -34.53,
+          "tier2_count": 4,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "050025": {
+      "name": "博时标普500A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 15.94,
+          "sharpe": 0.67,
+          "max_drawdown": -31.17,
+          "tier2_count": 1,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 15.94,
+          "sharpe": 0.67,
+          "max_drawdown": -31.17,
+          "tier2_count": 1,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "006105": {
+      "name": "宏利印度股票A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": -0.62,
+          "sharpe": 0.06,
+          "max_drawdown": -36.3,
+          "tier2_count": 0,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": -0.62,
+          "sharpe": 0.06,
+          "max_drawdown": -36.3,
+          "tier2_count": 0,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "010011": {
+      "name": "",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "亏损年占比 < 25%"
+          ],
+          "xirr_5yr": 6.29,
+          "sharpe": 0.4,
+          "max_drawdown": -6.77,
+          "tier2_count": 2,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "5年XIRR ≥ 20%",
+            "夏普 ≥ 1.0",
+            "亏损年占比 < 25%"
+          ],
+          "xirr_5yr": 6.29,
+          "sharpe": 0.4,
+          "max_drawdown": -6.77,
+          "tier2_count": 2,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "016701": {
+      "name": "银华海外数字经济A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": true,
+          "failures": [
+            "成立仅 3.2 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 32.47,
+          "sharpe": 1.17,
+          "max_drawdown": -25.86,
+          "tier2_count": 5,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": true,
+          "failures": [
+            "成立仅 3.2 年 (要求 ≥ 5)"
+          ],
+          "xirr_5yr": 32.47,
+          "sharpe": 1.17,
+          "max_drawdown": -25.86,
+          "tier2_count": 5,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "270042": {
+      "name": "广发纳斯达克100A",
+      "category": "nasdaq_core",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 21.94,
+          "sharpe": 0.71,
+          "max_drawdown": -31.18,
+          "tier2_count": 2,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 21.94,
+          "sharpe": 0.71,
+          "max_drawdown": -31.18,
+          "tier2_count": 2,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "000834": {
+      "name": "大成纳斯达克100A",
+      "category": "nasdaq_core",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 21.39,
+          "sharpe": 0.7,
+          "max_drawdown": -30.11,
+          "tier2_count": 2,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 21.39,
+          "sharpe": 0.7,
+          "max_drawdown": -30.11,
+          "tier2_count": 2,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "539002": {
+      "name": "建信新兴市场A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%"
+          ],
+          "xirr_5yr": 41.21,
+          "sharpe": 0.76,
+          "max_drawdown": -39.89,
+          "tier2_count": 2,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%"
+          ],
+          "xirr_5yr": 41.21,
+          "sharpe": 0.76,
+          "max_drawdown": -39.89,
+          "tier2_count": 2,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "270023": {
+      "name": "广发全球精选A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 31.04,
+          "sharpe": 0.59,
+          "max_drawdown": -54.4,
+          "tier2_count": 1,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": false,
+          "failures": [
+            "夏普 ≥ 1.0",
+            "回撤 ≥ -30%",
+            "亏损年占比 < 25%",
+            "Calmar ≥ 0.8"
+          ],
+          "xirr_5yr": 31.04,
+          "sharpe": 0.59,
+          "max_drawdown": -54.4,
+          "tier2_count": 1,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "006555": {
+      "name": "浦银安盛全球智能科技A",
+      "category": "qdii_satellite",
+      "added": "2026-05-17",
+      "history": [
+        {
+          "date": "2026-05-17",
+          "passes": true,
+          "failures": [],
+          "xirr_5yr": 33.25,
+          "sharpe": 0.78,
+          "max_drawdown": -34.38,
+          "tier2_count": 3,
+          "bonus_score": 0
+        },
+        {
+          "date": "2026-05-18",
+          "passes": true,
+          "failures": [],
+          "xirr_5yr": 33.25,
+          "sharpe": 0.78,
+          "max_drawdown": -34.38,
+          "tier2_count": 3,
+          "bonus_score": 0
+        }
+      ]
+    },
+    "019075": {
+      "name": "嘉实全球产业精选混合发起式(QDII)人民币",
+      "category": "rising_star",
+      "added": "2026-05-17",
+      "history": [],
+      "rising_star_score": 0.925,
+      "rising_star_date": "2026-05-17"
+    },
+    "017071": {
+      "name": "申万菱信全球新能源股票型发起式(QDII)A",
+      "category": "rising_star",
+      "added": "2026-05-17",
+      "history": [],
+      "rising_star_score": 0.88,
+      "rising_star_date": "2026-05-17"
+    },
+    "019155": {
+      "name": "易方达全球配置混合(QDII)A(人民币)",
+      "category": "rising_star",
+      "added": "2026-05-17",
+      "history": [],
+      "rising_star_score": 0.87,
+      "rising_star_date": "2026-05-17"
+    },
+    "015204": {
+      "name": "银华全球新能源车量化优选股票(QDII)A",
+      "category": "rising_star",
+      "added": "2026-05-17",
+      "history": [],
+      "rising_star_score": 0.84,
+      "rising_star_date": "2026-05-17"
+    },
+    "012922": {
+      "name": "易方达全球成长精选混合(QDII)人民币C",
+      "category": "rising_star",
+      "added": "2026-05-17",
+      "history": [],
+      "rising_star_score": 0.83,
+      "rising_star_date": "2026-05-17"
+    },
+    "015202": {
+      "name": "汇添富全球移动互联混合(QDII)人民币C",
+      "category": "rising_star",
+      "added": "2026-05-17",
+      "history": [],
+      "rising_star_score": 0.83,
+      "rising_star_date": "2026-05-17"
+    },
+    "015203": {
+      "name": "汇添富全球移动互联混合(QDII)人民币D",
+      "category": "rising_star",
+      "added": "2026-05-17",
+      "history": [],
+      "rising_star_score": 0.83,
+      "rising_star_date": "2026-05-17"
+    }
+  },
+  "last_run": "2026-05-18 07:52"
+}

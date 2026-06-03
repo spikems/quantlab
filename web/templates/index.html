@@ -1,0 +1,271 @@
+{% extends "base.html" %}
+{% block title %}仪表盘 — QDII 策略看板{% endblock %}
+{% block content %}
+
+<!-- Three PE Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+  {% for card in pe_cards %}
+  <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-5">
+    <div class="text-xs text-gray-400 mb-2">{{ card.label }}</div>
+    <div class="flex items-center gap-3 mb-3">
+      <div class="w-12 h-12 rounded-full flex items-center justify-center text-white text-lg font-bold"
+           style="background: {{ card.zone_color }};">
+        {{ card.current_pe }}
+      </div>
+      <div>
+        <div class="text-lg font-bold text-gray-800">PE {{ card.current_pe }}</div>
+        <div class="text-xs font-medium" style="color: {{ card.zone_color }};">{{ card.zone_label }} · P{{ card.percentile | int }}</div>
+      </div>
+    </div>
+    <p class="text-xs text-gray-500">{{ card.suggestion }}</p>
+  </div>
+  {% endfor %}
+</div>
+
+<!-- Index Returns Table -->
+<div class="bg-white rounded-xl shadow-sm border border-gray-200 p-5 mb-8">
+  <h3 class="font-semibold text-gray-800 mb-4">指数行情 ({{ returns.as_of }})</h3>
+  <div class="overflow-x-auto">
+    <table class="w-full text-sm">
+      <thead>
+        <tr class="border-b border-gray-100 text-left text-gray-500">
+          <th class="pb-2 font-medium">指数</th>
+          <th class="pb-2 font-medium text-right">1周</th>
+          <th class="pb-2 font-medium text-right">1月</th>
+          <th class="pb-2 font-medium text-right">年初至今</th>
+          <th class="pb-2 font-medium text-right">1年</th>
+          <th class="pb-2 font-medium text-right">3年</th>
+          <th class="pb-2 font-medium text-right">5年</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for idx in returns.indices %}
+        <tr class="border-b border-gray-50 hover:bg-gray-50">
+          <td class="py-3 font-medium text-gray-700">{{ idx.name }}</td>
+          {% for period in ['1w','1m','ytd','1y','3y','5y'] %}
+          {% set v = idx.get(period) %}
+          <td class="py-3 text-right font-mono {% if v is not none and v > 0 %}text-red-500{% elif v is not none and v < 0 %}text-green-500{% else %}text-gray-400{% endif %}">
+            {{ "%+.2f%%" | format(v) if v is not none else '-' }}
+          </td>
+          {% endfor %}
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Top-5 Recommendations -->
+<div class="bg-white rounded-xl shadow-sm border border-gray-200 p-5 mb-8">
+  <div class="flex items-center justify-between mb-4">
+    <h3 class="font-semibold text-gray-800">本期 Top-5 推荐</h3>
+    {% if top5 and top5.as_of %}
+    <span class="text-xs text-gray-400">截至 {{ top5.as_of }}</span>
+    {% endif %}
+  </div>
+  {% if top5 and top5.top5 %}
+  <div class="overflow-x-auto">
+    <table class="w-full text-sm">
+      <thead>
+        <tr class="border-b border-gray-100 text-left text-gray-500">
+          <th class="pb-2 font-medium">排名</th>
+          <th class="pb-2 font-medium">代码</th>
+          <th class="pb-2 font-medium">名称</th>
+          <th class="pb-2 font-medium text-right">得分</th>
+          <th class="pb-2 font-medium">赛道</th>
+          <th class="pb-2 font-medium">标签</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for f in top5.top5 %}
+        <tr class="border-b border-gray-50 hover:bg-gray-50">
+          <td class="py-2.5 font-mono text-gray-400">#{{ f.rank }}</td>
+          <td class="py-2.5 font-mono text-blue-600">{{ f.code }}</td>
+          <td class="py-2.5">{{ f.name }}</td>
+          <td class="py-2.5 text-right font-mono">{{ "%.4f" | format(f.score) }}</td>
+          <td class="py-2.5"><span class="text-xs bg-gray-100 text-gray-600 px-2 py-0.5 rounded">{{ f.sector }}</span></td>
+          <td class="py-2.5">
+            {% for tag in f.tags %}
+            <span class="text-xs bg-blue-100 text-blue-700 px-2 py-0.5 rounded mr-1">{{ tag }}</span>
+            {% endfor %}
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% if top5.hot_themes %}
+  <div class="mt-3 text-xs text-gray-400">热门赛道: {{ top5.hot_themes | join('、') }}</div>
+  {% endif %}
+  {% else %}
+  <div class="flex items-center gap-3 text-gray-400">
+    <div class="spinner"></div>
+    <span>Top-5 数据计算中...</span>
+  </div>
+  {% endif %}
+</div>
+
+<!-- DCA Ranking -->
+{% if dca %}
+<div class="bg-white rounded-xl shadow-sm border border-gray-200 p-5 mb-8">
+  <h3 class="font-semibold text-gray-800 mb-1">每月定投 ¥1,000 — 定投年化收益排名</h3>
+  <p class="text-xs text-gray-400 mb-4">全市场公募基金，按过去 5 年 / 10 年定投年化收益率排序</p>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+    <!-- 5-year -->
+    <div>
+      <div class="text-sm font-medium text-gray-600 mb-2">近 5 年 Top 10</div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="border-b border-gray-100 text-left text-gray-500">
+              <th class="pb-2 font-medium">#</th>
+              <th class="pb-2 font-medium">代码</th>
+              <th class="pb-2 font-medium">名称</th>
+              <th class="pb-2 font-medium text-right">总收益</th>
+              <th class="pb-2 font-medium text-right">年化</th>
+              <th class="pb-2 font-medium text-right">年胜率</th>
+              <th class="pb-2 font-medium text-right">季胜率</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for f in dca.top5_5y %}
+            <tr class="border-b border-gray-50 hover:bg-gray-50">
+              <td class="py-2 font-mono text-gray-400">{{ loop.index }}</td>
+              <td class="py-2 font-mono text-blue-600">{{ f.code }}</td>
+              <td class="py-2">{{ f.name }}</td>
+              <td class="py-2 text-right font-mono {% if f.total_return > 0 %}text-red-500{% else %}text-green-500{% endif %}">{{ "%.1f" | format(f.total_return) }}%</td>
+              <td class="py-2 text-right font-mono {% if f.xirr > 0 %}text-red-500{% else %}text-green-500{% endif %}">{{ "%.1f" | format(f.xirr) }}%</td>
+              <td class="py-2 text-right font-mono {% if f.annual_win_rate > 0 %}text-red-500{% else %}text-green-500{% endif %}">{{ "%.0f" | format(f.annual_win_rate) }}%</td>
+              <td class="py-2 text-right font-mono {% if f.quarterly_win_rate > 0 %}text-red-500{% else %}text-green-500{% endif %}">{{ "%.0f" | format(f.quarterly_win_rate) }}%</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <!-- 10-year -->
+    <div>
+      <div class="text-sm font-medium text-gray-600 mb-2">近 10 年 Top 10</div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="border-b border-gray-100 text-left text-gray-500">
+              <th class="pb-2 font-medium">#</th>
+              <th class="pb-2 font-medium">代码</th>
+              <th class="pb-2 font-medium">名称</th>
+              <th class="pb-2 font-medium text-right">总收益</th>
+              <th class="pb-2 font-medium text-right">年化</th>
+              <th class="pb-2 font-medium text-right">年胜率</th>
+              <th class="pb-2 font-medium text-right">季胜率</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for f in dca.top5_10y %}
+            <tr class="border-b border-gray-50 hover:bg-gray-50">
+              <td class="py-2 font-mono text-gray-400">{{ loop.index }}</td>
+              <td class="py-2 font-mono text-blue-600">{{ f.code }}</td>
+              <td class="py-2">{{ f.name }}</td>
+              <td class="py-2 text-right font-mono {% if f.total_return > 0 %}text-red-500{% else %}text-green-500{% endif %}">{{ "%.1f" | format(f.total_return) }}%</td>
+              <td class="py-2 text-right font-mono {% if f.xirr > 0 %}text-red-500{% else %}text-green-500{% endif %}">{{ "%.1f" | format(f.xirr) }}%</td>
+              <td class="py-2 text-right font-mono {% if f.annual_win_rate > 0 %}text-red-500{% else %}text-green-500{% endif %}">{{ "%.0f" | format(f.annual_win_rate) }}%</td>
+              <td class="py-2 text-right font-mono {% if f.quarterly_win_rate > 0 %}text-red-500{% else %}text-green-500{% endif %}">{{ "%.0f" | format(f.quarterly_win_rate) }}%</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {% if dca.top5_10y|length == 0 %}
+      <p class="text-xs text-gray-400 mt-2">数据不足，暂无非 10 年历史的基金排名</p>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endif %}
+
+<!-- 全球指数 DCA 定投 -->
+{% if global_index_dca and global_index_dca.all %}
+<div class="bg-white rounded-xl shadow-sm border border-gray-200 p-5 mb-8">
+  <div class="flex items-center justify-between mb-4">
+    <div>
+      <h3 class="font-semibold text-gray-800">全球指数定投排名</h3>
+      <p class="text-xs text-gray-400">每月 ¥30,000 · 近 5 年 · 综合评分 = 年化×40% + 夏普×30% + 回撤×30%</p>
+    </div>
+    <select id="region-filter" onchange="filterGlobalIndices()" class="text-sm border border-gray-200 rounded-lg px-3 py-1.5 bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-300">
+      <option value="all">全部地区 ({{ global_index_dca.total_indices }})</option>
+      {% for r in global_index_dca.regions %}
+      <option value="{{ r }}">{{ r }}</option>
+      {% endfor %}
+    </select>
+  </div>
+  <div class="overflow-x-auto">
+    <table class="w-full text-sm" id="global-index-table">
+      <thead>
+        <tr class="border-b border-gray-100 text-left text-gray-500">
+          <th class="pb-2 font-medium">排名</th>
+          <th class="pb-2 font-medium">指数</th>
+          <th class="pb-2 font-medium">地区</th>
+          <th class="pb-2 font-medium text-right">综合评分</th>
+          <th class="pb-2 font-medium text-right">定投年化</th>
+          <th class="pb-2 font-medium text-right">最大回撤</th>
+          <th class="pb-2 font-medium text-right">夏普</th>
+          <th class="pb-2 font-medium text-right">月投终值</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for idx in global_index_dca.all %}
+        <tr class="border-b border-gray-50 hover:bg-gray-50 global-index-row" data-region="{{ idx.region }}">
+          <td class="py-2 font-mono text-gray-400">{{ loop.index }}</td>
+          <td class="py-2 font-medium text-gray-700">{{ idx.name }}</td>
+          <td class="py-2"><span class="text-xs bg-gray-100 text-gray-600 px-2 py-0.5 rounded">{{ idx.region }}</span></td>
+          <td class="py-2 text-right font-mono font-bold text-blue-600">{{ "%.1f" | format(idx.score) }}/5</td>
+          <td class="py-2 text-right font-mono {% if idx.annual_ret > 0 %}text-red-500{% else %}text-green-500{% endif %}">{{ "%+.1f" | format(idx.annual_ret) }}%</td>
+          <td class="py-2 text-right font-mono text-green-600">{{ "%.1f" | format(idx.max_dd) }}%</td>
+          <td class="py-2 text-right font-mono {% if idx.sharpe > 0.5 %}text-red-500{% elif idx.sharpe > 0 %}text-gray-600{% else %}text-green-500{% endif %}">{{ "%.2f" | format(idx.sharpe) }}</td>
+          <td class="py-2 text-right font-mono text-gray-700">¥{{ "%.0f" | format(idx.final_value/10000) }}万</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div class="mt-2 text-xs text-gray-400">
+    共 {{ global_index_dca.total_indices }} 个指数 · 数据来源: akshare · {{ global_index_dca.as_of }}
+  </div>
+</div>
+<script>
+function filterGlobalIndices() {
+  const filter = document.getElementById('region-filter').value;
+  const rows = document.querySelectorAll('.global-index-row');
+  rows.forEach((row, i) => {
+    const region = row.getAttribute('data-region');
+    const show = filter === 'all' || region === filter;
+    row.style.display = show ? '' : 'none';
+  });
+}
+</script>
+{% endif %}
+
+<!-- Quick Stats -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+  <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-4">
+    <div class="text-xs text-gray-400 mb-1">策略年化 IRR</div>
+    <div class="text-xl font-bold text-gray-800">14.3%</div>
+    <div class="text-xs text-gray-400">2016-2026 回测</div>
+  </div>
+  <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-4">
+    <div class="text-xs text-gray-400 mb-1">最大回撤</div>
+    <div class="text-xl font-bold text-gray-800">-19.3%</div>
+    <div class="text-xs text-gray-400">夏普 0.55</div>
+  </div>
+  <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-4">
+    <div class="text-xs text-gray-400 mb-1">季胜率</div>
+    <div class="text-xl font-bold text-gray-800">61.0%</div>
+    <div class="text-xs text-gray-400">卡尔玛 0.74</div>
+  </div>
+  <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-4">
+    <div class="text-xs text-gray-400 mb-1">合格池规模</div>
+    <div class="text-xl font-bold text-gray-800">{{ top5.stats.eligible_count if top5 else '-' }}</div>
+    <div class="text-xs text-gray-400">通过 DD: {{ top5.stats.dd_passed if top5 else '-' }}</div>
+  </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,252 @@
+{% extends "base.html" %}
+{% block title %}基金打分 — QDII 策略看板{% endblock %}
+{% block content %}
+
+<h1 class="text-xl font-bold text-gray-800 mb-2">单基金五维打分</h1>
+<p class="text-sm text-gray-400 mb-6">输入 6 位基金代码，查看五维度可选度评估（0-100 分）</p>
+
+<!-- Search Form -->
+<div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 mb-8">
+  <div class="flex gap-3 mb-4">
+    <input id="fund-code-input" type="text" maxlength="6" placeholder="输入 6 位基金代码"
+           class="flex-1 px-4 py-2.5 border border-gray-300 rounded-lg font-mono text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+           autofocus>
+    <button id="search-btn" onclick="searchFund()"
+            class="bg-blue-600 text-white px-6 py-2.5 rounded-lg font-medium hover:bg-blue-700 transition text-sm">
+      查询
+    </button>
+  </div>
+  <div class="flex flex-wrap gap-2">
+    <span class="text-xs text-gray-400 self-center mr-1">常用基金:</span>
+    {% for code, name in [("017436","华宝纳指精选"), ("000834","大成纳指100"), ("012920","易方达全球成长"), ("006373","国富全球科技"), ("017730","嘉实全球产业"), ("016701","银华海外数字经济"), ("005698","华夏全球科技"), ("013402","华夏恒生科技")] %}
+    <button onclick="quickSearch('{{ code }}')"
+            class="text-xs bg-gray-100 hover:bg-gray-200 text-gray-600 px-2.5 py-1 rounded transition font-mono">
+      {{ code }}
+    </button>
+    {% endfor %}
+  </div>
+</div>
+
+<!-- Loading -->
+<div id="loading" class="hidden text-center py-8">
+  <div class="spinner mx-auto mb-3"></div>
+  <p class="text-sm text-gray-400">正在获取基金数据并计算五维打分...</p>
+</div>
+
+<!-- Error -->
+<div id="error-msg" class="hidden bg-red-50 border border-red-200 rounded-xl p-4 mb-8">
+  <p id="error-text" class="text-sm text-red-700"></p>
+</div>
+
+<!-- Result -->
+<div id="result" class="hidden">
+  <!-- Overview Card -->
+  <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 mb-8">
+    <div class="flex items-center justify-between flex-wrap gap-4">
+      <div>
+        <div class="text-sm text-gray-400 mb-1"><span id="result-code" class="font-mono"></span></div>
+        <div class="text-2xl font-bold text-gray-800" id="result-name"></div>
+      </div>
+      <div class="flex items-center gap-4">
+        <div class="text-center">
+          <div class="text-4xl font-bold" id="result-score"></div>
+          <div class="text-xs text-gray-400 mt-1">可选度总分</div>
+        </div>
+        <div id="result-grade-badge" class="px-4 py-2 rounded-lg text-white font-semibold text-sm"></div>
+      </div>
+    </div>
+    <!-- Grade explanation -->
+    <div class="mt-4 flex gap-2 text-xs">
+      <span class="bg-green-100 text-green-700 px-2 py-1 rounded">≥70 强烈推荐</span>
+      <span class="bg-yellow-100 text-yellow-700 px-2 py-1 rounded">50-69 可选卫星</span>
+      <span class="bg-orange-100 text-orange-700 px-2 py-1 rounded">35-49 观察</span>
+      <span class="bg-red-100 text-red-700 px-2 py-1 rounded">&lt;35 排除</span>
+    </div>
+  </div>
+
+  <!-- Dimension Breakdown -->
+  <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 mb-8">
+    <h3 class="font-semibold text-gray-800 mb-4">五维度明细</h3>
+    <div class="space-y-4" id="dimensions-container">
+    </div>
+  </div>
+
+  <!-- Yearly Returns -->
+  <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6">
+    <div class="flex items-center justify-between mb-4">
+      <h3 class="font-semibold text-gray-800">年度收益明细</h3>
+      <button id="yearly-btn" onclick="loadYearlyReturns()"
+              class="text-xs bg-blue-100 text-blue-700 px-3 py-1.5 rounded hover:bg-blue-200 transition">
+        计算年度收益
+      </button>
+    </div>
+    <div id="yearly-loading" class="hidden text-center py-4">
+      <div class="spinner mx-auto mb-2"></div>
+      <p class="text-xs text-gray-400">读取净值数据...</p>
+    </div>
+    <div id="yearly-error" class="hidden text-xs text-red-500"></div>
+    <div id="yearly-container" class="hidden">
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="border-b border-gray-100 text-left text-gray-500">
+              <th class="pb-2 font-medium">年份</th>
+              <th class="pb-2 font-medium text-right">年初 NAV</th>
+              <th class="pb-2 font-medium text-right">年末 NAV</th>
+              <th class="pb-2 font-medium text-right">年度收益</th>
+            </tr>
+          </thead>
+          <tbody id="yearly-body">
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function getGradeStyle(grade) {
+  switch(grade) {
+    case 'strong_buy': return { bg: '#22c55e', text: '强烈推荐' };
+    case 'satellite': return { bg: '#eab308', text: '可选(卫星)' };
+    case 'watch': return { bg: '#f97316', text: '观察' };
+    default: return { bg: '#ef4444', text: '排除' };
+  }
+}
+
+function getBarColor(pct) {
+  if (pct >= 70) return 'score-green';
+  if (pct >= 50) return 'score-yellow';
+  if (pct >= 35) return 'score-orange';
+  return 'score-red';
+}
+
+function searchFund() {
+  var code = document.getElementById('fund-code-input').value.trim();
+  if (!code || code.length < 6) return;
+  doSearch(code);
+}
+
+function quickSearch(code) {
+  document.getElementById('fund-code-input').value = code;
+  doSearch(code);
+}
+
+function doSearch(code) {
+  document.getElementById('result').classList.add('hidden');
+  document.getElementById('error-msg').classList.add('hidden');
+  document.getElementById('loading').classList.remove('hidden');
+
+  fetch('/api/score/' + code)
+    .then(function(r) { return r.json(); })
+    .then(function(data) {
+      document.getElementById('loading').classList.add('hidden');
+
+      if (data.error) {
+        document.getElementById('error-text').textContent = data.error;
+        document.getElementById('error-msg').classList.remove('hidden');
+        return;
+      }
+
+      var gs = getGradeStyle(data.grade);
+
+      document.getElementById('result-code').textContent = data.fund_code;
+      document.getElementById('result-name').textContent = data.fund_name;
+      document.getElementById('result-score').textContent = data.score;
+      document.getElementById('result-score').style.color = gs.bg;
+      var badge = document.getElementById('result-grade-badge');
+      badge.textContent = gs.text;
+      badge.style.background = gs.bg;
+
+      var dimsHtml = '';
+      data.dimensions.forEach(function(d) {
+        var barColor = getBarColor(d.pct);
+        dimsHtml += '<div>' +
+          '<div class="flex justify-between items-center mb-1">' +
+            '<span class="text-sm font-medium text-gray-700">' + d.name +
+              '<span class="text-xs text-gray-400 ml-1">(' + d.weighted + '/' + d.max_score + ')</span>' +
+            '</span>' +
+            '<span class="text-xs font-mono text-gray-500">' + d.pct + '%</span>' +
+          '</div>' +
+          '<div class="w-full bg-gray-100 rounded-full h-2.5 mb-1">' +
+            '<div class="score-bar ' + barColor + ' h-2.5" style="width:' + d.pct + '%"></div>' +
+          '</div>' +
+          '<p class="text-xs text-gray-400">' + d.detail + '</p>' +
+        '</div>';
+      });
+      document.getElementById('dimensions-container').innerHTML = dimsHtml;
+
+      // Auto-display yearly returns
+      if (data.yearly && data.yearly.length > 0) {
+        var rows = '';
+        data.yearly.forEach(function(y) {
+          var cls = y.return_pct > 0 ? 'text-red-500' : 'text-green-500';
+          rows += '<tr class="border-b border-gray-50">' +
+            '<td class="py-2 font-mono text-gray-600">' + y.year + '</td>' +
+            '<td class="py-2 text-right font-mono text-gray-500">' + y.start_nav.toFixed(4) + '</td>' +
+            '<td class="py-2 text-right font-mono text-gray-500">' + y.end_nav.toFixed(4) + '</td>' +
+            '<td class="py-2 text-right font-mono font-semibold ' + cls + '">' + y.return_pct.toFixed(2) + '%</td>' +
+            '</tr>';
+        });
+        document.getElementById('yearly-body').innerHTML = rows;
+        document.getElementById('yearly-container').classList.remove('hidden');
+        document.getElementById('yearly-btn').classList.add('hidden');
+      }
+
+      document.getElementById('result').classList.remove('hidden');
+    })
+    .catch(function(err) {
+      document.getElementById('loading').classList.add('hidden');
+      document.getElementById('error-text').textContent = '网络错误: ' + err.message;
+      document.getElementById('error-msg').classList.remove('hidden');
+    });
+}
+
+function loadYearlyReturns() {
+  var code = document.getElementById('fund-code-input').value.trim();
+  if (!code || code.length < 6) return;
+
+  document.getElementById('yearly-container').classList.add('hidden');
+  document.getElementById('yearly-error').classList.add('hidden');
+  document.getElementById('yearly-loading').classList.remove('hidden');
+
+  fetch('/api/score/' + code + '/yearly')
+    .then(function(r) { return r.json(); })
+    .then(function(data) {
+      document.getElementById('yearly-loading').classList.add('hidden');
+
+      if (data.error) {
+        document.getElementById('yearly-error').textContent = data.error;
+        document.getElementById('yearly-error').classList.remove('hidden');
+        return;
+      }
+
+      var rows = '';
+      data.yearly.forEach(function(y) {
+        var cls = y.return_pct > 0 ? 'text-red-500' : 'text-green-500';
+        rows += '<tr class="border-b border-gray-50">' +
+          '<td class="py-2 font-mono text-gray-600">' + y.year + '</td>' +
+          '<td class="py-2 text-right font-mono text-gray-500">' + y.start_nav.toFixed(4) + '</td>' +
+          '<td class="py-2 text-right font-mono text-gray-500">' + y.end_nav.toFixed(4) + '</td>' +
+          '<td class="py-2 text-right font-mono font-semibold ' + cls + '">' + y.return_pct.toFixed(2) + '%</td>' +
+          '</tr>';
+      });
+
+      document.getElementById('yearly-body').innerHTML = rows;
+      document.getElementById('yearly-container').classList.remove('hidden');
+      document.getElementById('yearly-btn').textContent = '重新计算';
+    })
+    .catch(function(err) {
+      document.getElementById('yearly-loading').classList.add('hidden');
+      document.getElementById('yearly-error').textContent = '网络错误: ' + err.message;
+      document.getElementById('yearly-error').classList.remove('hidden');
+    });
+}
+
+// Enter key to search
+document.getElementById('fund-code-input').addEventListener('keydown', function(e) {
+  if (e.key === 'Enter') searchFund();
+});
+</script>
+
+{% endblock %}

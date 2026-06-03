@@ -1,0 +1,112 @@
+[
+  {
+    "fold": 1,
+    "train_years": [
+      2019,
+      2020,
+      2021
+    ],
+    "val_year": 2022,
+    "ndcg_3": 0.5406434073398505,
+    "ndcg_5": 0.5298218027398874,
+    "ndcg_10": 0.5264084424023932,
+    "n_train": 4315,
+    "n_val": 3198,
+    "top10_features": [
+      "vol_1m",
+      "atr_14_pct",
+      "z_ret_12m",
+      "csi300_vs_ma200",
+      "market_breadth",
+      "z_vol_1m",
+      "max_dd_1m",
+      "z_ret_6m",
+      "skew_1m",
+      "vol_ratio_1m_3m"
+    ]
+  },
+  {
+    "fold": 2,
+    "train_years": [
+      2019,
+      2020,
+      2021,
+      2022
+    ],
+    "val_year": 2023,
+    "ndcg_3": 0.6202043438952397,
+    "ndcg_5": 0.6461165035145432,
+    "ndcg_10": 0.6010488053251959,
+    "n_train": 7513,
+    "n_val": 4589,
+    "top10_features": [
+      "max_dd_3m",
+      "max_daily_ret_1m",
+      "atr_14_pct",
+      "max_dd_1m",
+      "z_vol_1m",
+      "excess_ret_3m",
+      "ret_6m",
+      "vol_ratio_1m_3m",
+      "drawdown_depth",
+      "downside_vol_1m"
+    ]
+  },
+  {
+    "fold": 3,
+    "train_years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "val_year": 2024,
+    "ndcg_3": 0.6270167871803152,
+    "ndcg_5": 0.6078115551640035,
+    "ndcg_10": 0.5846132618309657,
+    "n_train": 12102,
+    "n_val": 5422,
+    "top10_features": [
+      "market_breadth",
+      "price_vs_ma60",
+      "z_ret_6m",
+      "excess_ret_3m",
+      "atr_14_pct",
+      "ret_1w",
+      "max_dd_1m",
+      "vol_ratio_1m_3m",
+      "drawdown_depth",
+      "z_ret_1w"
+    ]
+  },
+  {
+    "fold": 4,
+    "train_years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "val_year": 2025,
+    "ndcg_3": 0.5786198670869607,
+    "ndcg_5": 0.5636555042444864,
+    "ndcg_10": 0.5381672750599094,
+    "n_train": 17524,
+    "n_val": 5860,
+    "top10_features": [
+      "drawdown_depth",
+      "csi300_ret_1m",
+      "market_breadth",
+      "excess_ret_1m",
+      "vol_ratio_1m_3m",
+      "z_ret_12m",
+      "price_vs_ma60",
+      "ret_1m",
+      "skew_1m",
+      "max_dd_1m"
+    ]
+  }
+]

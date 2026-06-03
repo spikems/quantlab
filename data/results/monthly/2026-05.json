@@ -1,0 +1,636 @@
+{
+  "date": "2026-05-18 07:52",
+  "nasdaq_pe": 35.2,
+  "portfolio_value": 399882,
+  "category_weights": {
+    "nasdaq_core": {
+      "current": 21.1,
+      "target": "35-45%",
+      "status": "偏低"
+    },
+    "qdii_satellite": {
+      "current": 27.4,
+      "target": "25-35%",
+      "status": "正常"
+    },
+    "a_share": {
+      "current": 5.3,
+      "target": "5-10%",
+      "status": "正常"
+    },
+    "gold": {
+      "current": 2.8,
+      "target": "3-5%",
+      "status": "偏低"
+    },
+    "defense": {
+      "current": 43.5,
+      "target": "15-25%",
+      "status": "偏高"
+    }
+  },
+  "screening": {
+    "270023": {
+      "name": "广发全球精选股票(QDII)人民币A",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 1,
+      "tier3_score": 3,
+      "xirr_5yr": 31.04,
+      "sharpe": 0.59,
+      "max_drawdown": -54.4
+    },
+    "001668": {
+      "name": "汇添富全球移动互联混合(QDII)人民币A",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 1,
+      "tier3_score": 3,
+      "xirr_5yr": 25.38,
+      "sharpe": 0.59,
+      "max_drawdown": -42.04
+    },
+    "013328": {
+      "name": "嘉实全球价值股票(QDII)人民币",
+      "category": "qdii_satellite",
+      "passes": true,
+      "tier1_pass": true,
+      "tier2_count": 4,
+      "tier3_score": 1,
+      "xirr_5yr": 21.79,
+      "sharpe": 0.73,
+      "max_drawdown": -17.48
+    },
+    "006555": {
+      "name": "浦银安盛全球智能科技(QDII)A",
+      "category": "qdii_satellite",
+      "passes": true,
+      "tier1_pass": true,
+      "tier2_count": 3,
+      "tier3_score": 2,
+      "xirr_5yr": 33.25,
+      "sharpe": 0.78,
+      "max_drawdown": -34.38
+    },
+    "007721": {
+      "name": "天弘标普500发起(QDII-FOF)A",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 1,
+      "tier3_score": 0,
+      "xirr_5yr": 14.95,
+      "sharpe": 0.69,
+      "max_drawdown": -31.07
+    },
+    "005698": {
+      "name": "华夏全球科技先锋混合(QDII)A(人民币)",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 1,
+      "tier3_score": 3,
+      "xirr_5yr": 37.26,
+      "sharpe": 0.74,
+      "max_drawdown": -54.28
+    },
+    "006373": {
+      "name": "国富全球科技互联混合(QDII)人民币A",
+      "category": "qdii_satellite",
+      "passes": true,
+      "tier1_pass": true,
+      "tier2_count": 4,
+      "tier3_score": 2,
+      "xirr_5yr": 42.58,
+      "sharpe": 1.09,
+      "max_drawdown": -34.53
+    },
+    "270042": {
+      "name": "广发纳斯达克100ETF联接人民币(QDII)A",
+      "category": "nasdaq_core",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 2,
+      "tier3_score": 3,
+      "xirr_5yr": 21.94,
+      "sharpe": 0.71,
+      "max_drawdown": -31.18
+    },
+    "014678": {
+      "name": "永赢添添悦6个月持有混合A",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": false,
+      "tier2_count": 3,
+      "tier3_score": 1,
+      "xirr_5yr": 4.28,
+      "sharpe": 0.56,
+      "max_drawdown": -1.58
+    },
+    "457001": {
+      "name": "国富亚洲机会股票(QDII)A",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 1,
+      "tier3_score": 3,
+      "xirr_5yr": 33.86,
+      "sharpe": 0.49,
+      "max_drawdown": -48.52
+    },
+    "007455": {
+      "name": "富国蓝筹精选股票(QDII)人民币",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 0,
+      "tier3_score": 1,
+      "xirr_5yr": 19.78,
+      "sharpe": 0.32,
+      "max_drawdown": -45.88
+    },
+    "010011": {
+      "name": "景顺景颐招利6个月持有期债券A",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 2,
+      "tier3_score": 1,
+      "xirr_5yr": 6.29,
+      "sharpe": 0.4,
+      "max_drawdown": -6.77
+    },
+    "002891": {
+      "name": "华夏移动互联混合人民币",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 1,
+      "tier3_score": 1,
+      "xirr_5yr": 22.69,
+      "sharpe": 0.12,
+      "max_drawdown": -66.11
+    },
+    "486002": {
+      "name": "工银全球精选股票(QDII)",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 2,
+      "tier3_score": 1,
+      "xirr_5yr": 13.83,
+      "sharpe": 0.53,
+      "max_drawdown": -28.69
+    },
+    "018229": {
+      "name": "易方达全球优质企业混合(QDII)A(人民币份额)",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": false,
+      "tier2_count": 5,
+      "tier3_score": 5,
+      "xirr_5yr": 59.76,
+      "sharpe": 1.77,
+      "max_drawdown": -20.02
+    },
+    "012733": {
+      "name": "易方达中证人工智能主题ETF联接A",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": false,
+      "tier2_count": 2,
+      "tier3_score": 3,
+      "xirr_5yr": 39.54,
+      "sharpe": 0.69,
+      "max_drawdown": -42.75
+    },
+    "017653": {
+      "name": "创金合信全球芯片产业股票发起(QDII)A",
+      "category": "qdii_satellite",
+      "passes": true,
+      "tier1_pass": true,
+      "tier2_count": 5,
+      "tier3_score": 3,
+      "xirr_5yr": 41.03,
+      "sharpe": 1.13,
+      "max_drawdown": -23.85
+    },
+    "164212": {
+      "name": "天弘全球新能源汽车股票(QDII-LOF)A",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": false,
+      "tier2_count": 5,
+      "tier3_score": 3,
+      "xirr_5yr": 48.97,
+      "sharpe": 1.18,
+      "max_drawdown": -23.32
+    },
+    "000041": {
+      "name": "华夏全球股票(QDII)(人民币)",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 0,
+      "tier3_score": 1,
+      "xirr_5yr": 15.49,
+      "sharpe": 0.27,
+      "max_drawdown": -59.31
+    },
+    "016701": {
+      "name": "银华海外数字经济量化选股混合发起式(QDII)A",
+      "category": "qdii_satellite",
+      "passes": true,
+      "tier1_pass": true,
+      "tier2_count": 5,
+      "tier3_score": 3,
+      "xirr_5yr": 32.47,
+      "sharpe": 1.17,
+      "max_drawdown": -25.86
+    },
+    "012535": {
+      "name": "万家全球成长一年持有期混合(QDII)A",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": false,
+      "tier2_count": 0,
+      "tier3_score": 1,
+      "xirr_5yr": 18.3,
+      "sharpe": -0.03,
+      "max_drawdown": -61.38
+    },
+    "012348": {
+      "name": "天弘恒生科技ETF联接A",
+      "category": "contra",
+      "passes": false,
+      "tier1_pass": false,
+      "tier2_count": 0,
+      "tier3_score": 1,
+      "xirr_5yr": 2.43,
+      "sharpe": -0.13,
+      "max_drawdown": -57.84
+    },
+    "012920": {
+      "name": "易方达全球成长精选混合(QDII)人民币A",
+      "category": "qdii_satellite",
+      "passes": true,
+      "tier1_pass": true,
+      "tier2_count": 5,
+      "tier3_score": 4,
+      "xirr_5yr": 65.02,
+      "sharpe": 1.62,
+      "max_drawdown": -20.18
+    },
+    "017730": {
+      "name": "嘉实全球产业升级股票发起式(QDII)A",
+      "category": "qdii_satellite",
+      "passes": true,
+      "tier1_pass": true,
+      "tier2_count": 5,
+      "tier3_score": 4,
+      "xirr_5yr": 69.95,
+      "sharpe": 1.7,
+      "max_drawdown": -27.98
+    },
+    "050025": {
+      "name": "博时标普500ETF联接A",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 1,
+      "tier3_score": 1,
+      "xirr_5yr": 15.94,
+      "sharpe": 0.67,
+      "max_drawdown": -31.17
+    },
+    "040046": {
+      "name": "华安纳斯达克100ETF联接(QDII)A",
+      "category": "nasdaq_core",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 2,
+      "tier3_score": 3,
+      "xirr_5yr": 21.35,
+      "sharpe": 0.69,
+      "max_drawdown": -31.24
+    },
+    "008072": {
+      "name": "景顺长城创业板综指增强A",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 1,
+      "tier3_score": 3,
+      "xirr_5yr": 25.06,
+      "sharpe": 0.52,
+      "max_drawdown": -49.0
+    },
+    "003949": {
+      "name": "兴全稳泰债券A",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 2,
+      "tier3_score": 1,
+      "xirr_5yr": 2.72,
+      "sharpe": -0.01,
+      "max_drawdown": -4.05
+    },
+    "501226": {
+      "name": "长城全球新能源车股票发起式(QDII)A",
+      "category": "qdii_satellite",
+      "passes": true,
+      "tier1_pass": true,
+      "tier2_count": 5,
+      "tier3_score": 5,
+      "xirr_5yr": 51.91,
+      "sharpe": 1.52,
+      "max_drawdown": -23.85
+    },
+    "539002": {
+      "name": "建信新兴市场混合(QDII)A",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 2,
+      "tier3_score": 3,
+      "xirr_5yr": 41.21,
+      "sharpe": 0.76,
+      "max_drawdown": -39.89
+    },
+    "006105": {
+      "name": "宏利印度股票(QDII)A",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 0,
+      "tier3_score": 1,
+      "xirr_5yr": -0.62,
+      "sharpe": 0.06,
+      "max_drawdown": -36.3
+    },
+    "519696": {
+      "name": "交银环球精选混合(QDII)A",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 0,
+      "tier3_score": 1,
+      "xirr_5yr": 7.86,
+      "sharpe": 0.1,
+      "max_drawdown": -32.2
+    },
+    "017436": {
+      "name": "华宝纳斯达克精选股票发起式(QDII)A",
+      "category": "nasdaq_core",
+      "passes": true,
+      "tier1_pass": true,
+      "tier2_count": 5,
+      "tier3_score": 3,
+      "xirr_5yr": 27.27,
+      "sharpe": 1.18,
+      "max_drawdown": -29.87
+    },
+    "008253": {
+      "name": "华宝致远混合(QDII)A",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 1,
+      "tier3_score": 3,
+      "xirr_5yr": 26.88,
+      "sharpe": 0.39,
+      "max_drawdown": -51.56
+    },
+    "018155": {
+      "name": "创金合信全球医药生物股票发起(QDII)A",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": false,
+      "tier2_count": 3,
+      "tier3_score": 3,
+      "xirr_5yr": 32.59,
+      "sharpe": 0.88,
+      "max_drawdown": -20.73
+    },
+    "013402": {
+      "name": "华夏恒生科技ETF发起式联接(QDII)A",
+      "category": "contra",
+      "passes": false,
+      "tier1_pass": false,
+      "tier2_count": 0,
+      "tier3_score": 1,
+      "xirr_5yr": 3.09,
+      "sharpe": -0.03,
+      "max_drawdown": -52.44
+    },
+    "100055": {
+      "name": "富国全球科技互联网股票(QDII)A",
+      "category": "qdii_satellite",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 1,
+      "tier3_score": 3,
+      "xirr_5yr": 33.24,
+      "sharpe": 0.7,
+      "max_drawdown": -46.94
+    },
+    "000218": {
+      "name": "国泰黄金ETF联接A",
+      "category": "qdii_satellite",
+      "passes": true,
+      "tier1_pass": true,
+      "tier2_count": 4,
+      "tier3_score": 3,
+      "xirr_5yr": 27.67,
+      "sharpe": 1.06,
+      "max_drawdown": -25.02
+    },
+    "000834": {
+      "name": "大成纳斯达克100ETF联接(QDII)A",
+      "category": "nasdaq_core",
+      "passes": false,
+      "tier1_pass": true,
+      "tier2_count": 2,
+      "tier3_score": 0,
+      "xirr_5yr": 21.39,
+      "sharpe": 0.7,
+      "max_drawdown": -30.11
+    },
+    "016664": {
+      "name": "天弘全球高端制造混合(QDII)A",
+      "category": "qdii_satellite",
+      "passes": true,
+      "tier1_pass": true,
+      "tier2_count": 4,
+      "tier3_score": 5,
+      "xirr_5yr": 79.04,
+      "sharpe": 1.56,
+      "max_drawdown": -30.39
+    }
+  },
+  "signals": [
+    {
+      "type": "HOLD",
+      "priority": "MED",
+      "code": "000834",
+      "name": "大成纳斯达克100",
+      "action": "维持定投不变",
+      "reason": "限购保护 (≤100元/天), 不通过项: 夏普 ≥ 1.0; 回撤 ≥ -30%; Calmar ≥ 0.8"
+    },
+    {
+      "type": "HOLD",
+      "priority": "MED",
+      "code": "007721",
+      "name": "天弘标普500",
+      "action": "维持定投不变",
+      "reason": "限购保护 (≤100元/天), 不通过项: 5年XIRR ≥ 20%; 夏普 ≥ 1.0; 回撤 ≥ -30%; Calmar ≥ 0.8"
+    },
+    {
+      "type": "HOLD",
+      "priority": "MED",
+      "code": "005698",
+      "name": "华夏全球科技先锋",
+      "action": "维持定投, 继续观察",
+      "reason": "未通过 2/3 月: 夏普 ≥ 1.0; 回撤 ≥ -30%; 亏损年占比 < 25%; Calmar ≥ 0.8"
+    },
+    {
+      "type": "HOLD",
+      "priority": "LOW",
+      "code": "006373",
+      "name": "国富全球科技互联",
+      "action": "维持定投不变",
+      "reason": "通过筛选, 限购保护中"
+    },
+    {
+      "type": "HOLD",
+      "priority": "LOW",
+      "code": "012733",
+      "name": "易方达人工智能主题",
+      "action": "维持不变",
+      "reason": "非 QDII 持仓, 不参与 QDII 筛选 (债券/黄金/A股 定期权重检查即可)"
+    },
+    {
+      "type": "HOLD",
+      "priority": "LOW",
+      "code": "006555",
+      "name": "浦银安盛全球智能科技A",
+      "action": "维持定投不变",
+      "reason": "通过筛选, 限购保护中"
+    },
+    {
+      "type": "HOLD",
+      "priority": "LOW",
+      "code": "014678",
+      "name": "永赢添添悦混合A",
+      "action": "维持不变",
+      "reason": "非 QDII 持仓, 不参与 QDII 筛选 (债券/黄金/A股 定期权重检查即可)"
+    },
+    {
+      "type": "HOLD",
+      "priority": "LOW",
+      "code": "008072",
+      "name": "景顺创业板综指增强",
+      "action": "维持不变",
+      "reason": "非 QDII 持仓, 不参与 QDII 筛选 (债券/黄金/A股 定期权重检查即可)"
+    },
+    {
+      "type": "HOLD",
+      "priority": "LOW",
+      "code": "017730",
+      "name": "嘉实全球产业升级",
+      "action": "维持定投不变",
+      "reason": "通过筛选, 限购保护中"
+    },
+    {
+      "type": "HOLD",
+      "priority": "LOW",
+      "code": "003949",
+      "name": "兴全稳泰债券A",
+      "action": "维持不变",
+      "reason": "非 QDII 持仓, 不参与 QDII 筛选 (债券/黄金/A股 定期权重检查即可)"
+    },
+    {
+      "type": "HOLD",
+      "priority": "LOW",
+      "code": "012920",
+      "name": "易方达全球成长精选",
+      "action": "维持定投不变",
+      "reason": "通过筛选, 限购保护中"
+    },
+    {
+      "type": "HOLD",
+      "priority": "LOW",
+      "code": "000218",
+      "name": "国泰黄金ETF联接",
+      "action": "维持不变",
+      "reason": "非 QDII 持仓, 不参与 QDII 筛选 (债券/黄金/A股 定期权重检查即可)"
+    },
+    {
+      "type": "HOLD",
+      "priority": "LOW",
+      "code": "010011",
+      "name": "景顺景颐招利债券A",
+      "action": "维持不变",
+      "reason": "非 QDII 持仓, 不参与 QDII 筛选 (债券/黄金/A股 定期权重检查即可)"
+    },
+    {
+      "type": "WATCH",
+      "priority": "MED",
+      "code": "013328",
+      "name": "嘉实全球价值股票(QDII)人民币",
+      "action": "观察 3 个月后确认",
+      "reason": "通过三层次筛选, T3得分: 1, XIRR: 21.8%"
+    },
+    {
+      "type": "WATCH",
+      "priority": "MED",
+      "code": "017653",
+      "name": "创金合信全球芯片产业股票发起(QDII)A",
+      "action": "观察 3 个月后确认",
+      "reason": "通过三层次筛选, T3得分: 3, XIRR: 41.0%"
+    },
+    {
+      "type": "WATCH",
+      "priority": "MED",
+      "code": "016701",
+      "name": "银华海外数字经济量化选股混合发起式(QDII)A",
+      "action": "观察 3 个月后确认",
+      "reason": "通过三层次筛选, T3得分: 3, XIRR: 32.5%"
+    },
+    {
+      "type": "WATCH",
+      "priority": "MED",
+      "code": "501226",
+      "name": "长城全球新能源车股票发起式(QDII)A",
+      "action": "观察 3 个月后确认",
+      "reason": "通过三层次筛选, T3得分: 5, XIRR: 51.9%"
+    },
+    {
+      "type": "WATCH",
+      "priority": "MED",
+      "code": "017436",
+      "name": "华宝纳斯达克精选股票发起式(QDII)A",
+      "action": "观察 3 个月后确认",
+      "reason": "通过三层次筛选, T3得分: 3, XIRR: 27.3%"
+    },
+    {
+      "type": "WATCH",
+      "priority": "MED",
+      "code": "016664",
+      "name": "天弘全球高端制造混合(QDII)A",
+      "action": "观察 3 个月后确认",
+      "reason": "通过三层次筛选, T3得分: 5, XIRR: 79.0%"
+    },
+    {
+      "type": "CONTRA",
+      "priority": "HIGH",
+      "code": "013402",
+      "name": "华夏恒生科技ETF联接",
+      "action": "距目标 ¥20,000 还差 ¥3,000, 维持 ¥400/天定投",
+      "reason": "反转策略, 当前 ¥17,000 (收益率 -1.25%)"
+    }
+  ]
+}

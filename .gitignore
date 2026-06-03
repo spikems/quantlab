@@ -1,0 +1,55 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+# Python build artifacts below (not project lib/)
+# lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+myenv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Cache
+data/cache/
+*.cache
+
+# Environment
+.env
+.env.local
+
+# Data files (keep results, ignore cache)
+*.tmp
+
+# Claude Code session data
+.claude/
+
+# ML training artifacts
+ml/catboost_info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CatBoost temp files
+ml/catboost_info/tmp/

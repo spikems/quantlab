@@ -1,0 +1,71 @@
+{
+  "benchmark": {
+    "type": "DCA\u57fa\u51c6",
+    "benchmark_etf": "513300",
+    "start": "2022-01-04",
+    "end": "2026-05-06",
+    "years": 4.33,
+    "n_months": 52,
+    "total_invested": 2080000.0,
+    "final_value": 3341416.28,
+    "total_return": 1.0972,
+    "annual_return": 0.1864,
+    "monthly_win_rate": 0.5,
+    "max_drawdown": -0.1417,
+    "sharpe": 1.0886,
+    "calmar": 1.3154,
+    "sortino": 3.1398,
+    "recovery_days": 12,
+    "recovery_months": 0.6
+  },
+  "a_no_filter": {
+    "start": "2022-01-01",
+    "end": "2026-05-20",
+    "years": 4.33,
+    "n_months": 52,
+    "total_invested": 2080000.0,
+    "final_value": 2092023.11,
+    "total_return": -0.0422,
+    "annual_return": -0.0099,
+    "monthly_win_rate": 0.4423,
+    "max_drawdown": -0.0714,
+    "recovery_days": 53,
+    "recovery_months": 2.5,
+    "sharpe": -0.3144,
+    "calmar": -0.1387,
+    "sortino": -0.3031,
+    "regime_stats": {
+      "cn_bull": 52,
+      "cn_transition": 0,
+      "cn_bear": 0
+    }
+  },
+  "d_nasdaq": {
+    "start": "2022-01-01",
+    "end": "2026-05-20",
+    "years": 4.33,
+    "n_months": 52,
+    "total_invested": 2080000.0,
+    "final_value": 2105444.02,
+    "total_return": -0.0354,
+    "annual_return": -0.0083,
+    "monthly_win_rate": 0.4423,
+    "max_drawdown": -0.0738,
+    "recovery_days": 53,
+    "recovery_months": 2.5,
+    "sharpe": -0.3868,
+    "calmar": -0.1124,
+    "sortino": -0.4137,
+    "regime_stats": {
+      "cn_bull": 26,
+      "cn_transition": 11,
+      "cn_bear": 15,
+      "us_bull": 48,
+      "us_transition": 1,
+      "us_bear": 3,
+      "qdii_only_months": 15,
+      "a_only_months": 3,
+      "all_months": 34
+    }
+  }
+}

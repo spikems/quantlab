@@ -1,0 +1,1444 @@
+{
+  "李湘杰": {
+    "funds": [
+      "000041",
+      "005698"
+    ],
+    "composite_xirr_5yr": 25.11,
+    "funds_with_xirr": 2,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "潘中宁": {
+    "funds": [
+      "000041"
+    ],
+    "composite_xirr_5yr": 14.35,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "姜征昊": {
+    "funds": [
+      "000041"
+    ],
+    "composite_xirr_5yr": 14.35,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "恽雷": {
+    "funds": [
+      "202801",
+      "012584",
+      "012585"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 3,
+    "updated_at": "2026-05-23"
+  },
+  "胡宇飞": {
+    "funds": [
+      "070012"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "张军": {
+    "funds": [
+      "377016",
+      "378546",
+      "378006",
+      "003630",
+      "003629",
+      "003631",
+      "007280",
+      "006282",
+      "005615",
+      "005614",
+      "005613"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 11,
+    "updated_at": "2026-05-23"
+  },
+  "徐猛": {
+    "funds": [
+      "513330",
+      "159920",
+      "513180",
+      "159850",
+      "000071",
+      "000075",
+      "013171",
+      "013172",
+      "013403",
+      "013402",
+      "006381"
+    ],
+    "composite_xirr_5yr": 2.44,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 11,
+    "updated_at": "2026-05-23"
+  },
+  "冯剑峰": {
+    "funds": [
+      "011420",
+      "011421",
+      "011422",
+      "011423"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 4,
+    "updated_at": "2026-05-23"
+  },
+  "白圭尧": {
+    "funds": [
+      "512970"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "王郧": {
+    "funds": [
+      "512970"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "王鑫晨": {
+    "funds": [
+      "000990",
+      "000988",
+      "000989"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 3,
+    "updated_at": "2026-05-23"
+  },
+  "余海燕": {
+    "funds": [
+      "110031",
+      "110033",
+      "110032",
+      "510900",
+      "513000",
+      "006330",
+      "006329",
+      "006328",
+      "006327",
+      "513050"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 10,
+    "updated_at": "2026-05-23"
+  },
+  "唐晨": {
+    "funds": [
+      "320013",
+      "163208",
+      "320017"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 3,
+    "updated_at": "2026-05-23"
+  },
+  "林念": {
+    "funds": [
+      "486001",
+      "486002",
+      "009562"
+    ],
+    "composite_xirr_5yr": 13.02,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 3,
+    "updated_at": "2026-05-23"
+  },
+  "杨桢霄": {
+    "funds": [
+      "008284",
+      "008285"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "殷春涛": {
+    "funds": [
+      "161116",
+      "003323",
+      "161129",
+      "003322",
+      "003321",
+      "007976",
+      "007977",
+      "007978"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 8,
+    "updated_at": "2026-05-23"
+  },
+  "刘平": {
+    "funds": [
+      "012208",
+      "012209",
+      "002891",
+      "002892"
+    ],
+    "composite_xirr_5yr": 22.41,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 4,
+    "updated_at": "2026-05-23"
+  },
+  "徐漫": {
+    "funds": [
+      "012208",
+      "012209"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "江伟轩": {
+    "funds": [
+      "001065",
+      "001063",
+      "001061",
+      "002880",
+      "002878",
+      "002877",
+      "006448",
+      "006446",
+      "006445"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 9,
+    "updated_at": "2026-05-23"
+  },
+  "杨涛": {
+    "funds": [
+      "050020",
+      "050030",
+      "050202",
+      "050203"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 4,
+    "updated_at": "2026-05-23"
+  },
+  "郭志辉": {
+    "funds": [
+      "050030",
+      "050202",
+      "050203"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 3,
+    "updated_at": "2026-05-23"
+  },
+  "刘依姗": {
+    "funds": [
+      "510900",
+      "513010",
+      "161125",
+      "003718",
+      "513000",
+      "003721",
+      "161128",
+      "513050",
+      "012860",
+      "012869",
+      "012868",
+      "012861"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 12,
+    "updated_at": "2026-05-23"
+  },
+  "庄宇飞": {
+    "funds": [
+      "002391",
+      "002393",
+      "002392",
+      "002429",
+      "002427",
+      "002426"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 6,
+    "updated_at": "2026-05-23"
+  },
+  "张湛": {
+    "funds": [
+      "513010"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "柳军": {
+    "funds": [
+      "513130"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "倪斌": {
+    "funds": [
+      "000614",
+      "160416",
+      "513580",
+      "513030",
+      "513880",
+      "040046",
+      "040048",
+      "040047",
+      "513080"
+    ],
+    "composite_xirr_5yr": 20.91,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 9,
+    "updated_at": "2026-05-23"
+  },
+  "夏宜冰": {
+    "funds": [
+      "163813"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "王子赟": {
+    "funds": [
+      "002403",
+      "002402",
+      "002401",
+      "002400"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 4,
+    "updated_at": "2026-05-23"
+  },
+  "刘杰": {
+    "funds": [
+      "001092",
+      "001093",
+      "159941",
+      "270042",
+      "000369",
+      "000370",
+      "006480",
+      "006479",
+      "000055"
+    ],
+    "composite_xirr_5yr": 21.48,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 9,
+    "updated_at": "2026-05-23"
+  },
+  "张钟玉": {
+    "funds": [
+      "160717",
+      "160719"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "马君": {
+    "funds": [
+      "159822"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "李宜璇": {
+    "funds": [
+      "159822",
+      "161815",
+      "161831"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 3,
+    "updated_at": "2026-05-23"
+  },
+  "李俊": {
+    "funds": [
+      "513660",
+      "000948",
+      "005734"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 3,
+    "updated_at": "2026-05-23"
+  },
+  "郑涛": {
+    "funds": [
+      "002287",
+      "002286",
+      "008097",
+      "008098",
+      "008096",
+      "008095"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 6,
+    "updated_at": "2026-05-23"
+  },
+  "师华鹏": {
+    "funds": [
+      "007205",
+      "007204"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "范博扬": {
+    "funds": [
+      "007205",
+      "007204"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "蒋一茜": {
+    "funds": [
+      "070031",
+      "160723"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "张琴": {
+    "funds": [
+      "070031",
+      "160723"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "郭子琨": {
+    "funds": [
+      "100050",
+      "008367",
+      "008368",
+      "007140"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 4,
+    "updated_at": "2026-05-23"
+  },
+  "冉凌浩": {
+    "funds": [
+      "096001",
+      "000834",
+      "159740",
+      "008752",
+      "008751",
+      "011941",
+      "013404"
+    ],
+    "composite_xirr_5yr": 20.86,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 7,
+    "updated_at": "2026-05-23"
+  },
+  "朱丹": {
+    "funds": [
+      "000103",
+      "160213",
+      "160216"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 3,
+    "updated_at": "2026-05-23"
+  },
+  "邵文婷": {
+    "funds": [
+      "164906"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "蔡铮": {
+    "funds": [
+      "164906",
+      "519696"
+    ],
+    "composite_xirr_5yr": 7.52,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "张韡": {
+    "funds": [
+      "004877",
+      "004879",
+      "004878",
+      "470888"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 4,
+    "updated_at": "2026-05-23"
+  },
+  "洪鹄": {
+    "funds": [
+      "004877",
+      "004879",
+      "004878"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 3,
+    "updated_at": "2026-05-23"
+  },
+  "翁启森": {
+    "funds": [
+      "040018",
+      "040021"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "苏圻涵": {
+    "funds": [
+      "040018",
+      "040021"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "何博": {
+    "funds": [
+      "161620"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "程越楷": {
+    "funds": [
+      "161620"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "陈悦": {
+    "funds": [
+      "161815"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "徐成": {
+    "funds": [
+      "003972",
+      "003973",
+      "000934",
+      "457001",
+      "006374",
+      "006373",
+      "006370"
+    ],
+    "composite_xirr_5yr": 36.71,
+    "funds_with_xirr": 2,
+    "total_funds_managed": 7,
+    "updated_at": "2026-05-23"
+  },
+  "马秋思": {
+    "funds": [
+      "003972",
+      "003973"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "李博涵": {
+    "funds": [
+      "539001",
+      "539003",
+      "539002",
+      "008708",
+      "008706",
+      "008707"
+    ],
+    "composite_xirr_5yr": 40.41,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 6,
+    "updated_at": "2026-05-23"
+  },
+  "朱金钰": {
+    "funds": [
+      "539001",
+      "539003",
+      "008708",
+      "008706",
+      "008707"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 5,
+    "updated_at": "2026-05-23"
+  },
+  "彭陈晨": {
+    "funds": [
+      "010645",
+      "010644",
+      "012062",
+      "012061",
+      "012060"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 5,
+    "updated_at": "2026-05-23"
+  },
+  "王超": {
+    "funds": [
+      "010645",
+      "010644",
+      "513580"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 3,
+    "updated_at": "2026-05-23"
+  },
+  "孙悦": {
+    "funds": [
+      "012380",
+      "012379"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "赖鹏": {
+    "funds": [
+      "012380",
+      "012379"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "过蓓蓓": {
+    "funds": [
+      "164701"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "张坤": {
+    "funds": [
+      "118001"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "王鑫": {
+    "funds": [
+      "159747",
+      "513800"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "张其思": {
+    "funds": [
+      "159747",
+      "501018",
+      "513800",
+      "006476"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 4,
+    "updated_at": "2026-05-23"
+  },
+  "万琼": {
+    "funds": [
+      "513500",
+      "159742",
+      "050025",
+      "513060",
+      "513360",
+      "013425",
+      "006075"
+    ],
+    "composite_xirr_5yr": 15.53,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 7,
+    "updated_at": "2026-05-23"
+  },
+  "赵宪成": {
+    "funds": [
+      "050015",
+      "000927"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "李耀柱": {
+    "funds": [
+      "270023",
+      "000906"
+    ],
+    "composite_xirr_5yr": 30.5,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "郝黎黎": {
+    "funds": [
+      "206006",
+      "000290",
+      "001876",
+      "006285",
+      "008320",
+      "008321"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 6,
+    "updated_at": "2026-05-23"
+  },
+  "祁广东": {
+    "funds": [
+      "007363",
+      "007362",
+      "007361",
+      "007360"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 4,
+    "updated_at": "2026-05-23"
+  },
+  "高峥": {
+    "funds": [
+      "519601"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "陈舒薇": {
+    "funds": [
+      "519696"
+    ],
+    "composite_xirr_5yr": 7.52,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "傅瑶纯": {
+    "funds": [
+      "519981",
+      "004999",
+      "004998",
+      "011706"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 4,
+    "updated_at": "2026-05-23"
+  },
+  "曹世宇": {
+    "funds": [
+      "000179",
+      "000180"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "柏杨": {
+    "funds": [
+      "011583",
+      "011584"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "陈俊杰": {
+    "funds": [
+      "000043",
+      "000044"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "常亚桥": {
+    "funds": [
+      "005534"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "周晶": {
+    "funds": [
+      "241001",
+      "501021",
+      "162411",
+      "002423",
+      "162415",
+      "008253",
+      "008254",
+      "007844",
+      "001481",
+      "006127",
+      "009975"
+    ],
+    "composite_xirr_5yr": 26.3,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 11,
+    "updated_at": "2026-05-23"
+  },
+  "杨洋": {
+    "funds": [
+      "241001",
+      "501021",
+      "162411",
+      "002423",
+      "162415",
+      "008253",
+      "008254",
+      "007844",
+      "001481",
+      "006127",
+      "009975"
+    ],
+    "composite_xirr_5yr": 26.3,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 11,
+    "updated_at": "2026-05-23"
+  },
+  "廖欣宇": {
+    "funds": [
+      "001691"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "叶力舟": {
+    "funds": [
+      "002230"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "赵宗庭": {
+    "funds": [
+      "513520",
+      "159892"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "程星烨": {
+    "funds": [
+      "539002"
+    ],
+    "composite_xirr_5yr": 40.41,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "房乐": {
+    "funds": [
+      "539002"
+    ],
+    "composite_xirr_5yr": 40.41,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "王紫菡": {
+    "funds": [
+      "159741"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "王菀宜": {
+    "funds": [
+      "009108",
+      "009193"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "刘树荣": {
+    "funds": [
+      "161124",
+      "006263"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "胡超": {
+    "funds": [
+      "012348",
+      "012349",
+      "008764",
+      "008763",
+      "007722",
+      "007721",
+      "009225",
+      "009226"
+    ],
+    "composite_xirr_5yr": 8.17,
+    "funds_with_xirr": 2,
+    "total_funds_managed": 8,
+    "updated_at": "2026-05-23"
+  },
+  "刘冬": {
+    "funds": [
+      "012348",
+      "012349"
+    ],
+    "composite_xirr_5yr": 1.81,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "宋钊贤": {
+    "funds": [
+      "003720",
+      "161127",
+      "161126",
+      "003719",
+      "012867",
+      "012866",
+      "012865",
+      "012864"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 8,
+    "updated_at": "2026-05-23"
+  },
+  "王元春": {
+    "funds": [
+      "118002",
+      "000593"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "师婧": {
+    "funds": [
+      "006105"
+    ],
+    "composite_xirr_5yr": -0.95,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "赵年珅": {
+    "funds": [
+      "100055"
+    ],
+    "composite_xirr_5yr": 32.38,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "郑慧莲": {
+    "funds": [
+      "006310",
+      "006309",
+      "006308"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 3,
+    "updated_at": "2026-05-23"
+  },
+  "陈亘斯": {
+    "funds": [
+      "080006"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "华玲": {
+    "funds": [
+      "080006"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "伍臣东": {
+    "funds": [
+      "003722",
+      "012871",
+      "012870"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 3,
+    "updated_at": "2026-05-23"
+  },
+  "IKEDA KAE": {
+    "funds": [
+      "006555"
+    ],
+    "composite_xirr_5yr": 32.8,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "俞瑾": {
+    "funds": [
+      "006555"
+    ],
+    "composite_xirr_5yr": 32.8,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "徐恒": {
+    "funds": [
+      "002891",
+      "002892"
+    ],
+    "composite_xirr_5yr": 22.41,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "郭琨研": {
+    "funds": [
+      "002891",
+      "002892"
+    ],
+    "composite_xirr_5yr": 22.41,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "叶震南": {
+    "funds": [
+      "160125"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "吴昊": {
+    "funds": [
+      "165513"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "周寒颖": {
+    "funds": [
+      "262001",
+      "010671"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "张弘": {
+    "funds": [
+      "460010"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "罗文杰": {
+    "funds": [
+      "513600"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "赵蓓": {
+    "funds": [
+      "005700",
+      "005699"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "朱庆恒": {
+    "funds": [
+      "206011",
+      "006283"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "赵隆隆": {
+    "funds": [
+      "003243"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "狄星华": {
+    "funds": [
+      "006374",
+      "006373"
+    ],
+    "composite_xirr_5yr": 41.72,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "杨瑨": {
+    "funds": [
+      "001668"
+    ],
+    "composite_xirr_5yr": 24.52,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "刘扬": {
+    "funds": [
+      "161229"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "艾小军": {
+    "funds": [
+      "513100"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "陶斐然": {
+    "funds": [
+      "501300",
+      "003606"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "陈阳": {
+    "funds": [
+      "501300",
+      "003606"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "李悦": {
+    "funds": [
+      "160644",
+      "006792"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "周欣": {
+    "funds": [
+      "160644",
+      "006792"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "刘伟琳": {
+    "funds": [
+      "164824",
+      "005801"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "刘子豪": {
+    "funds": [
+      "164824",
+      "005801"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "陈会荣": {
+    "funds": [
+      "008752",
+      "008751",
+      "011941"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 3,
+    "updated_at": "2026-05-23"
+  },
+  "张峰": {
+    "funds": [
+      "100061",
+      "007455",
+      "010583",
+      "010591"
+    ],
+    "composite_xirr_5yr": 17.66,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 4,
+    "updated_at": "2026-05-23"
+  },
+  "姚曦": {
+    "funds": [
+      "004243",
+      "162719",
+      "006680",
+      "006679"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 4,
+    "updated_at": "2026-05-23"
+  },
+  "汪孟海": {
+    "funds": [
+      "007455",
+      "010583"
+    ],
+    "composite_xirr_5yr": 17.66,
+    "funds_with_xirr": 1,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "成涛": {
+    "funds": [
+      "004422",
+      "004420",
+      "004419",
+      "004421"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 4,
+    "updated_at": "2026-05-23"
+  },
+  "李锐敏": {
+    "funds": [
+      "159866"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "史宝珖": {
+    "funds": [
+      "159866"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "单文": {
+    "funds": [
+      "002379",
+      "002380"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "霍华明": {
+    "funds": [
+      "012804",
+      "012805"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "邱小乐": {
+    "funds": [
+      "005243"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 1,
+    "updated_at": "2026-05-23"
+  },
+  "陈涵": {
+    "funds": [
+      "003387",
+      "003386",
+      "003385"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 3,
+    "updated_at": "2026-05-23"
+  },
+  "沈博文": {
+    "funds": [
+      "000274",
+      "000275"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 2,
+    "updated_at": "2026-05-23"
+  },
+  "范刚强": {
+    "funds": [
+      "007975",
+      "008183",
+      "007729"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 3,
+    "updated_at": "2026-05-23"
+  },
+  "谢今": {
+    "funds": [
+      "007975",
+      "008183",
+      "007729"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 3,
+    "updated_at": "2026-05-23"
+  },
+  "乐无穹": {
+    "funds": [
+      "013128",
+      "013127",
+      "164705",
+      "010789"
+    ],
+    "composite_xirr_5yr": null,
+    "funds_with_xirr": 0,
+    "total_funds_managed": 4,
+    "updated_at": "2026-05-23"
+  }
+}

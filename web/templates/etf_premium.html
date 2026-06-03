@@ -1,0 +1,475 @@
+{% extends "base.html" %}
+{% block title %}纳指ETF — QDII 策略看板{% endblock %}
+{% block extra_head %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+{% endblock %}
+{% block content %}
+
+<h1 class="text-xl font-bold text-gray-800 mb-2">纳指 ETF 专区</h1>
+<p class="text-sm text-gray-400 mb-6">
+  底层指数行情 + 实时溢价率 + PE定投分析 + 历史定投收益
+  <span class="text-xs text-gray-300 ml-2">净值刷新: {{ premium.as_of }}</span>
+</p>
+
+{% if premium.error %}
+<div class="bg-red-50 border border-red-200 rounded-xl p-4 mb-8">
+  <p class="text-sm text-red-700">{{ premium.error }}</p>
+</div>
+{% endif %}
+
+<!-- ══════════ Section 1: Index Overview ══════════ -->
+{% set pe = premium.pe_info %}
+<div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 mb-8">
+  <div class="flex items-center justify-between flex-wrap gap-4">
+    <div>
+      <div class="text-xs text-gray-400 mb-1">纳斯达克100 指数</div>
+      <div class="text-2xl font-bold text-gray-800">
+        {% if pe.latest_price != '-' %}{{ pe.latest_price }}{% else %}-{% endif %}
+      </div>
+    </div>
+    <div class="flex items-center gap-3">
+      <div class="w-16 h-16 rounded-full flex items-center justify-center text-white text-xl font-bold"
+           style="background: {{ pe.zone_color }};">
+        {{ pe.current_pe }}
+      </div>
+      <div>
+        <div class="text-lg font-bold text-gray-800">PE {{ pe.current_pe }}</div>
+        <div class="text-sm font-medium" style="color: {{ pe.zone_color }};">{{ pe.zone_label }}</div>
+        {% if pe.pe_percentile is not none %}
+        <div class="text-xs text-gray-400">历史百分位 P{{ pe.pe_percentile | int }}</div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+  <!-- Returns -->
+  {% if pe.get('returns') %}
+  <div class="mt-4 grid grid-cols-3 md:grid-cols-7 gap-2 text-center">
+    {% for label in ['1周', '1月', '3月', '6月', '1年', '3年', '5年'] %}
+    {% set v = pe.returns.get(label) %}
+    <div class="bg-gray-50 rounded-lg p-2">
+      <div class="text-xs text-gray-400">{{ label }}</div>
+      <div class="font-mono font-semibold {% if v is not none and v > 0 %}text-red-500{% elif v is not none and v < 0 %}text-green-500{% else %}text-gray-400{% endif %}">
+        {{ "%+.1f" | format(v) if v is not none else '-' }}%
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  <!-- PE History Chart -->
+  {% if pe.pe_history %}
+  <div class="mt-6 bg-gray-50 rounded-xl p-4">
+    <div class="text-xs text-gray-400 mb-2">PE 历史走势（2016 至今）· 当前 {{ pe.current_pe }} · 百分位 P{{ pe.pe_percentile | int }}</div>
+    <div style="height:240px"><canvas id="peChart"></canvas></div>
+  </div>
+  {% endif %}
+</div>
+
+<!-- ══════════ Section 2: Best/Worst Summary ══════════ -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+  <div class="bg-green-50 border border-green-200 rounded-xl p-5">
+    <div class="text-xs text-green-600 mb-1">💡 溢价最低</div>
+    <div class="text-lg font-bold text-green-800">
+      {{ premium.best_etf.code }} {{ premium.best_etf.name }}
+    </div>
+    <div class="text-3xl font-bold text-green-700 mt-2">{{ premium.best_etf.avg5 }}%</div>
+    <div class="text-xs text-green-600 mt-1">近5日平均溢价率</div>
+  </div>
+  <div class="bg-red-50 border border-red-200 rounded-xl p-5">
+    <div class="text-xs text-red-600 mb-1">⚠ 溢价最高</div>
+    <div class="text-lg font-bold text-red-800">
+      {{ premium.worst_etf.code }} {{ premium.worst_etf.name }}
+    </div>
+    <div class="text-3xl font-bold text-red-700 mt-2">{{ premium.worst_etf.avg5 }}%</div>
+    <div class="text-xs text-red-600 mt-1">近5日平均溢价率</div>
+  </div>
+  <div class="bg-blue-50 border border-blue-200 rounded-xl p-5">
+    <div class="text-xs text-blue-600 mb-1">💰 差价</div>
+    <div class="text-3xl font-bold text-blue-700">
+      {{ (premium.worst_etf.avg5 - premium.best_etf.avg5)|round(1) }}%
+    </div>
+    <div class="text-xs text-blue-600 mt-2">{{ premium.savings_hint }}</div>
+  </div>
+</div>
+
+<!-- ══════════ Section 2b: Calendar Returns ══════════ -->
+{% if pe.get('yearly_returns') or pe.get('monthly_returns') %}
+<div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 mb-8">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+    <!-- 10-year calendar year returns -->
+    {% if pe.get('yearly_returns') %}
+    <div>
+      <h3 class="font-semibold text-gray-800 mb-3">过去10年自然年度收益</h3>
+      <div class="grid grid-cols-2 gap-2">
+        {% for y in pe.yearly_returns %}
+        <div class="bg-gray-50 rounded-lg p-3 flex items-center justify-between">
+          <span class="text-xs text-gray-400 font-mono">{{ y.year }}</span>
+          <span class="font-mono font-semibold {% if y.return_pct > 0 %}text-red-500{% elif y.return_pct < 0 %}text-green-500{% else %}text-gray-400{% endif %}">
+            {{ "%+.1f" | format(y.return_pct) }}%
+          </span>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+    {% endif %}
+    <!-- 12-month calendar returns -->
+    {% if pe.get('monthly_returns') %}
+    <div>
+      <h3 class="font-semibold text-gray-800 mb-3">过去12个自然月收益</h3>
+      <div class="grid grid-cols-3 gap-2">
+        {% for m in pe.monthly_returns %}
+        <div class="bg-gray-50 rounded-lg p-3 text-center">
+          <div class="text-xs text-gray-400 font-mono">{{ m.month }}</div>
+          <div class="font-mono font-semibold text-sm {% if m.return_pct > 0 %}text-red-500{% elif m.return_pct < 0 %}text-green-500{% else %}text-gray-400{% endif %}">
+            {{ "%+.1f" | format(m.return_pct) }}%
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</div>
+{% endif %}
+
+<!-- ══════════ Section 3: Premium Ranking (simplified) ══════════ -->
+<div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 mb-8">
+  <h3 class="font-semibold text-gray-800 mb-4">ETF 溢价排名</h3>
+  <div class="overflow-x-auto">
+    <table class="w-full text-sm">
+      <thead>
+        <tr class="border-b-2 border-gray-200 text-left text-gray-500">
+          <th class="pb-2 font-medium">#</th>
+          <th class="pb-2 font-medium">代码</th>
+          <th class="pb-2 font-medium">名称</th>
+          <th class="pb-2 font-medium text-right">最新溢价</th>
+          <th class="pb-2 font-medium text-right">5日均值</th>
+          <th class="pb-2 font-medium text-right">1月均值</th>
+          <th class="pb-2 font-medium text-right">3月均值</th>
+          <th class="pb-2 font-medium text-right">12月均值</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for item in premium.current_ranking %}
+        <tr class="border-b border-gray-50 hover:bg-gray-50 {% if loop.index <= 3 %}bg-green-50{% endif %}">
+          <td class="py-2.5 font-mono text-gray-400">{{ loop.index }}</td>
+          <td class="py-2.5 font-mono text-blue-600">{{ item.code }}</td>
+          <td class="py-2.5 font-medium">{{ item.name }}</td>
+          <td class="py-2.5 text-right font-mono {{ 'text-green-600' if item.premium_latest <= 2 else 'text-yellow-600' if item.premium_latest <= 3 else 'text-red-600' }}">
+            {{ item.premium_latest }}%
+          </td>
+          <td class="py-2.5 text-right font-mono font-semibold {% if item.premium_avg5 <= 2 %}text-green-600{% elif item.premium_avg5 <= 3 %}text-yellow-600{% else %}text-red-600{% endif %}">
+            {{ item.premium_avg5 }}%
+          </td>
+          <td class="py-2.5 text-right font-mono {{ 'text-green-600' if item.avg_1m <= 2 else 'text-yellow-600' if item.avg_1m <= 3 else 'text-red-600' }}">
+            {{ item.avg_1m }}%
+          </td>
+          <td class="py-2.5 text-right font-mono">{{ item.avg_3m }}%</td>
+          <td class="py-2.5 text-right font-mono">{{ item.avg_12m }}%</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div class="mt-3 text-xs text-gray-400">
+    绿色背景 = 当前溢价最低 Top 3 · 绿字溢价 ≤2% · 黄字 2-3% · 红字 >3%
+  </div>
+</div>
+
+<!-- ══════════ Section 4: PE-based Forward DCA Analysis ══════════ -->
+{% if premium.get('pe_dca_analysis') %}
+<div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 mb-8">
+  <h3 class="font-semibold text-gray-800 mb-2">不同PE水平下 — 定投未来收益（历史统计）</h3>
+  <p class="text-xs text-gray-400 mb-4">
+    基于2016年至今数据：如果当前处于某PE档位，持有1/3/5年定投的中位数年化收益
+    （每月¥1,000，按纳指价格定投）
+  </p>
+  <div class="overflow-x-auto">
+    <table class="w-full text-sm">
+      <thead>
+        <tr class="border-b-2 border-gray-200 text-left text-gray-500">
+          <th class="pb-2 font-medium">PE档位</th>
+          <th class="pb-2 font-medium text-right">次数</th>
+          <th class="pb-2 font-medium text-right">PE均值</th>
+          <th class="pb-2 font-medium text-right" colspan="2">持有1年</th>
+          <th class="pb-2 font-medium text-right" colspan="2">持有3年</th>
+          <th class="pb-2 font-medium text-right" colspan="2">持有5年</th>
+        </tr>
+        <tr class="border-b border-gray-100 text-left text-gray-400 text-xs">
+          <th></th><th></th><th></th>
+          <th class="pb-2 font-medium text-right">年化XIRR(中位)</th>
+          <th class="pb-2 font-medium text-right">总收益(中位)</th>
+          <th class="pb-2 font-medium text-right">年化XIRR(中位)</th>
+          <th class="pb-2 font-medium text-right">总收益(中位)</th>
+          <th class="pb-2 font-medium text-right">年化XIRR(中位)</th>
+          <th class="pb-2 font-medium text-right">总收益(中位)</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for r in premium.pe_dca_analysis %}
+        <tr class="border-b border-gray-50 hover:bg-gray-50">
+          <td class="py-2.5 font-medium {% if r.pe_avg <= 26 %}text-green-600{% elif r.pe_avg <= 32 %}text-yellow-600{% elif r.pe_avg <= 40 %}text-orange-600{% else %}text-red-600{% endif %}">
+            {{ r.pe_range }}
+          </td>
+          <td class="py-2.5 text-right font-mono">{{ r.count }}</td>
+          <td class="py-2.5 text-right font-mono">{{ r.pe_avg }}</td>
+          <!-- 1y -->
+          <td class="py-2.5 text-right font-mono {% if r.xirr_1y_med is not none and r.xirr_1y_med > 10 %}text-red-500{% elif r.xirr_1y_med is not none and r.xirr_1y_med < 0 %}text-green-500{% endif %}">
+            {{ r.xirr_1y_med | default('-') }}%
+          </td>
+          <td class="py-2.5 text-right font-mono {% if r.total_1y_med is not none and r.total_1y_med > 0 %}text-red-500{% elif r.total_1y_med is not none and r.total_1y_med < 0 %}text-green-500{% endif %}">
+            {{ r.total_1y_med | default('-') }}%
+          </td>
+          <!-- 3y -->
+          <td class="py-2.5 text-right font-mono {% if r.xirr_3y_med is not none and r.xirr_3y_med > 10 %}text-red-500{% elif r.xirr_3y_med is not none and r.xirr_3y_med < 0 %}text-green-500{% endif %}">
+            {{ r.xirr_3y_med | default('-') }}%
+          </td>
+          <td class="py-2.5 text-right font-mono {% if r.total_3y_med is not none and r.total_3y_med > 0 %}text-red-500{% elif r.total_3y_med is not none and r.total_3y_med < 0 %}text-green-500{% endif %}">
+            {{ r.total_3y_med | default('-') }}%
+          </td>
+          <!-- 5y -->
+          <td class="py-2.5 text-right font-mono {% if r.xirr_5y_med is not none and r.xirr_5y_med > 10 %}text-red-500{% elif r.xirr_5y_med is not none and r.xirr_5y_med < 0 %}text-green-500{% endif %}">
+            {{ r.xirr_5y_med | default('-') }}%
+          </td>
+          <td class="py-2.5 text-right font-mono {% if r.total_5y_med is not none and r.total_5y_med > 0 %}text-red-500{% elif r.total_5y_med is not none and r.total_5y_med < 0 %}text-green-500{% endif %}">
+            {{ r.total_5y_med | default('-') }}%
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <!-- Current PE indicator -->
+  {% if pe.current_pe != '-' %}
+  <div class="mt-4 bg-gray-50 rounded-lg p-3 text-sm">
+    <span class="text-gray-500">当前PE {{ pe.current_pe }} 处于 → </span>
+    {% for r in premium.pe_dca_analysis %}
+    {% if (pe.current_pe < 26 and r.pe_range == '<22') or
+           (26 <= pe.current_pe < 28 and r.pe_range == '26-28') or
+           (28 <= pe.current_pe < 32 and r.pe_range == '28-32') or
+           (32 <= pe.current_pe < 36 and r.pe_range == '32-36') or
+           (36 <= pe.current_pe < 40 and r.pe_range == '36-40') or
+           (40 <= pe.current_pe < 44 and r.pe_range == '40-44') or
+           (44 <= pe.current_pe < 50 and r.pe_range == '44-50') or
+           (pe.current_pe >= 50 and r.pe_range == '>50') %}
+    <span class="font-semibold" style="color: {{ r.pe_avg if r.pe_avg <= 26 else '#eab308' if r.pe_avg <= 32 else '#f97316' if r.pe_avg <= 40 else '#ef4444' }}">
+      {{ r.pe_range }} 档（历史 {{ r.count }} 次）
+    </span>
+    {% if r.get('xirr_1y_med') is not none %}
+    <span class="text-gray-500">→ 1年中位年化 {{ r.xirr_1y_med }}% / 3年中位年化 {{ r.xirr_3y_med | default('-') }}% / 5年中位年化 {{ r.xirr_5y_med | default('-') }}%</span>
+    {% endif %}
+    {% endif %}
+    {% endfor %}
+  </div>
+  {% endif %}
+</div>
+{% endif %}
+
+<!-- ══════════ Section 5: Lowest Days Ranking ══════════ -->
+<div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 mb-8">
+  <h3 class="font-semibold text-gray-800 mb-4">
+    近1年「哪只溢价最低天数最多」统计
+  </h3>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+    {% for item in premium.lowest_days_ranking %}
+    <div class="bg-gray-50 rounded-lg p-4">
+      <div class="flex items-center justify-between mb-2">
+        <span class="font-mono text-sm text-blue-600">{{ item.code }}</span>
+        <span class="text-sm font-bold">{{ item.name }}</span>
+      </div>
+      <div class="flex items-end gap-2">
+        <span class="text-2xl font-bold text-gray-800">{{ item.days }}</span>
+        <span class="text-xs text-gray-400 mb-1">天 ({{ item.pct }}%)</span>
+      </div>
+      <div class="w-full bg-gray-200 rounded-full h-2 mt-2">
+        <div class="h-2 rounded-full bg-blue-500" style="width: {{ item.pct * 2 }}%"></div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<!-- ══════════ Section 6: Monthly Trend ══════════ -->
+<div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 mb-8">
+  <div class="flex items-center justify-between mb-4">
+    <h3 class="font-semibold text-gray-800">月度溢价趋势</h3>
+    <span class="text-xs text-gray-400">2025年至今</span>
+  </div>
+  <div class="overflow-x-auto">
+    <table class="w-full text-sm">
+      <thead>
+        <tr class="border-b border-gray-100 text-left text-gray-500">
+          <th class="pb-2 font-medium">月份</th>
+          {% for code, name in [('513110','华泰柏瑞'), ('513300','华夏'), ('159513','大成'), ('159632','华安'), ('513870','富国'), ('159696','易方达'), ('159659','招商'), ('513100','国泰'), ('159941','广发')] %}
+          <th class="pb-2 font-medium text-right">{{ code }}<br><span class="text-xs text-gray-400">{{ name }}</span></th>
+          {% endfor %}
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in premium.monthly_trend %}
+        <tr class="border-b border-gray-50 hover:bg-gray-50">
+          <td class="py-1.5 font-mono text-gray-600">{{ row.month }}</td>
+          {% for code, _ in [('513110','华泰柏瑞'), ('513300','华夏'), ('159513','大成'), ('159632','华安'), ('513870','富国'), ('159696','易方达'), ('159659','招商'), ('513100','国泰'), ('159941','广发')] %}
+          {% set val = row.get(code) %}
+          <td class="py-1.5 text-right font-mono {% if val is not none and val > 5 %}text-red-500{% elif val is not none and val < 0 %}text-green-600 font-bold{% elif val is not none and val <= 1.5 %}text-green-600{% elif val is not none and val <= 3 %}text-yellow-600{% elif val is not none %}text-red-500{% else %}text-gray-300{% endif %}">
+            {{ "%+.2f" | format(val) if val is not none else '-' }}%
+          </td>
+          {% endfor %}
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ══════════ Section 7: Strategy Guide ══════════ -->
+<div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6">
+  <h3 class="font-semibold text-gray-800 mb-4">定投策略指南</h3>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+    <div>
+      <h4 class="font-medium text-gray-700 mb-2">溢价率含义</h4>
+      <p class="text-sm text-gray-500 leading-relaxed">
+        溢价率 = (ETF市价 / 净值 - 1) × 100%<br>
+        溢价越高，买入越不划算（同样钱买更少份额）<br>
+        折价（负溢价）是难得的加仓良机<br>
+        <strong>数据自动刷新：每次访问页面都会拉取最新净值</strong>
+      </p>
+    </div>
+    <div>
+      <h4 class="font-medium text-gray-700 mb-2">操作建议</h4>
+      <ul class="text-sm text-gray-500 space-y-1">
+        <li>• 溢价 &lt; 2%：适合加仓</li>
+        <li>• 溢价 2-3%：正常定投</li>
+        <li>• 溢价 3-5%：观望，不急买</li>
+        <li>• 溢价 &gt; 5%：暂缓，等溢价回落</li>
+        <li>• 折价：难得的加仓窗口</li>
+        <li>• 换 ETF 频率：月换 1 次足够（注意手续费万3）</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
+
+{% block extra_scripts %}
+{% if premium.pe_info.pe_history %}
+{% set pe = premium.pe_info %}
+<script>
+(function() {
+  var peHistory = {{ pe.pe_history | tojson }};
+  var currentPe = {{ pe.current_pe }};
+
+  var labels = peHistory.map(function(d) { return d.month; });
+  var values = peHistory.map(function(d) { return d.pe; });
+
+  var ctx = document.getElementById('peChart').getContext('2d');
+  new Chart(ctx, {
+    type: 'line',
+    data: {
+      labels: labels,
+      datasets: [{
+        label: 'PE',
+        data: values,
+        borderColor: '#3b82f6',
+        backgroundColor: 'rgba(59,130,246,0.1)',
+        borderWidth: 2,
+        pointRadius: 0,
+        pointHitRadius: 5,
+        fill: true,
+        tension: 0.1,
+      }],
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      interaction: { mode: 'index', intersect: false },
+      plugins: {
+        legend: { display: false },
+        tooltip: {
+          backgroundColor: 'rgba(0,0,0,0.85)',
+          titleFont: { size: 12 },
+          bodyFont: { size: 13 },
+          padding: 10,
+          cornerRadius: 8,
+          callbacks: { label: function(ctx) { return 'PE ' + ctx.parsed.y; } },
+        },
+      },
+      scales: {
+        x: {
+          ticks: { maxTicksLimit: 12, font: { size: 11 }, color: '#9ca3af' },
+          grid: { display: false },
+        },
+        y: {
+          min: Math.max(15, Math.floor(Math.min.apply(null, values) - 3)),
+          max: Math.ceil(Math.max.apply(null, values) + 5),
+          ticks: { font: { size: 11 }, color: '#9ca3af', callback: function(v) { return v; } },
+          grid: { color: 'rgba(0,0,0,0.06)' },
+        },
+      },
+    },
+    plugins: [{
+      id: 'peZones',
+      beforeDraw: function(chart) {
+        var ctx2 = chart.ctx;
+        var yScale = chart.scales.y;
+        var xScale = chart.scales.x;
+        var chartArea = chart.chartArea;
+
+        var zones = [
+          { min: 0, max: 26, color: 'rgba(34,197,94,0.12)' },
+          { min: 26, max: 32, color: 'rgba(234,179,8,0.12)' },
+          { min: 32, max: 45, color: 'rgba(249,115,22,0.08)' },
+        ];
+
+        zones.forEach(function(z) {
+          var yTop = yScale.getPixelForValue(z.max);
+          var yBot = yScale.getPixelForValue(z.min);
+          ctx2.save();
+          ctx2.fillStyle = z.color;
+          ctx2.fillRect(chartArea.left, yTop, chartArea.right - chartArea.left, yBot - yTop);
+          ctx2.restore();
+        });
+
+        if (currentPe >= yScale.min && currentPe <= yScale.max) {
+          var yPos = yScale.getPixelForValue(currentPe);
+          ctx2.save();
+          ctx2.strokeStyle = '#ef4444';
+          ctx2.lineWidth = 2;
+          ctx2.setLineDash([6, 4]);
+          ctx2.beginPath();
+          ctx2.moveTo(chartArea.left, yPos);
+          ctx2.lineTo(chartArea.right, yPos);
+          ctx2.stroke();
+          ctx2.restore();
+
+          ctx2.save();
+          ctx2.fillStyle = '#ef4444';
+          ctx2.font = 'bold 12px monospace';
+          ctx2.fillText('当前 ' + currentPe, chartArea.right - 80, yPos - 6);
+          ctx2.restore();
+        }
+
+        ctx2.save();
+        ctx2.font = '10px sans-serif';
+        var zoneLabels = [
+          { y: 20, text: '低估区', color: '#22c55e' },
+          { y: 29, text: '合理', color: '#eab308' },
+          { y: 38, text: '高估', color: '#f97316' },
+        ];
+        zoneLabels.forEach(function(zl) {
+          if (zl.y >= yScale.min && zl.y <= yScale.max) {
+            var yp = yScale.getPixelForValue(zl.y);
+            ctx2.fillStyle = zl.color;
+            ctx2.globalAlpha = 0.5;
+            ctx2.fillText(zl.text, chartArea.left + 6, yp + 14);
+            ctx2.globalAlpha = 1;
+          }
+        });
+        ctx2.restore();
+      },
+    }],
+  });
+})();
+</script>
+{% endif %}
+{% endblock %}

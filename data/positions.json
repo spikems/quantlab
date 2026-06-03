@@ -1,0 +1,23 @@
+{
+  "positions": {
+    "512690": {
+      "entry_date": "2026-05-15",
+      "entry_price": 0.455,
+      "highest": 0.455,
+      "name": "酒"
+    },
+    "513050": {
+      "entry_date": "2026-05-15",
+      "entry_price": 1.19,
+      "highest": 1.19,
+      "name": "中概互联"
+    },
+    "512980": {
+      "entry_date": "2026-05-15",
+      "entry_price": 0.982,
+      "highest": 0.982,
+      "name": "传媒"
+    }
+  },
+  "history": []
+}
